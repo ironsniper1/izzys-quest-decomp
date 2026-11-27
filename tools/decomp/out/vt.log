@@ -1,0 +1,46 @@
+2026-11-22 23:25:09 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/User/Desktop/izzy/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-22 23:25:09 INFO  (LoggingInitialization) Using log file: C:\Users\User\Desktop\izzy\decomp\out\vt.log  
+2026-11-22 23:25:09 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-22 23:25:09 INFO  (Preferences) Loading user preferences: C:\Users\User\Desktop\izzy\tools\ghidra_home\settings\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-22 23:25:09 INFO  (ClassSearcher) Searching for classes...  
+2026-11-22 23:25:11 INFO  (ClassSearcher) Class search complete (1883 ms)  
+2026-11-22 23:25:11 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-22 23:25:11 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-22 23:25:11 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-22 23:25:12 INFO  (DefaultTrustManagerFactory) Loaded 52 trusted CA certificates from the OS trust store.  
+2026-11-22 23:25:12 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-11-22 23:25:12 INFO  (AnalyzeHeadless) Headless startup complete (4542 ms)  
+2026-11-22 23:25:12 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-11-22 23:25:13 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\User\Desktop\izzy\decomp\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-22 23:25:13 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-22 23:25:13 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-22 23:25:13 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-22 23:25:17 DEBUG (SleighLanguage) Took 867ms (396ms inside lock) to initialize language C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-11-22 23:25:18 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /IZZY.EXE  
+2026-11-22 23:25:19 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportVtables.java 'C:\Users\User\Desktop\izzy\decomp\out\IZZY\vtables.tsv' '1008:5fca' '1008:c89c' '1010:2d12' '1010:2d16' '1010:72be' '1010:72c2' '1010:72c6' '1010:b8d2' '1010:dab0' '1018:829e' '1018:82a2' '1018:82a6'   
+2026-11-22 23:25:23 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\izzy\decomp\ghidra_scripts\ExportVtables.java  
+2026-11-22 23:25:23 INFO  (GhidraScript) ExportVtables.java> ExportVtables: done  
+2026-11-22 23:25:23 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /IZZY.EXE  

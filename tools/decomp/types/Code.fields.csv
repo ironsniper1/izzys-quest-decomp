@@ -1,0 +1,6 @@
+offset,type,count,name,comment
+0x0000,ptr32,1,vtable,1010:dab0
+0x0004,ptr32,1,data,bytecode buffer
+0x0008,int16,1,capacity,
+0x000a,int16,1,length,
+0x000c,int16,1,pos,read position (code_ReadByte/Word)

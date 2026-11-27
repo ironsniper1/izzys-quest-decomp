@@ -1,0 +1,73 @@
+2026-11-22 22:55:16 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/User/Desktop/izzy/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-22 22:55:16 INFO  (LoggingInitialization) Using log file: C:\Users\User\Desktop\izzy\decomp\out\IZZY.fixseg16.log  
+2026-11-22 22:55:16 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-22 22:55:16 INFO  (Preferences) Loading user preferences: C:\Users\User\Desktop\izzy\tools\ghidra_home\settings\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-22 22:55:16 INFO  (ClassSearcher) Searching for classes...  
+2026-11-22 22:55:18 INFO  (ClassSearcher) Class search complete (1894 ms)  
+2026-11-22 22:55:18 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-22 22:55:18 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-22 22:55:18 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-22 22:55:18 INFO  (DefaultTrustManagerFactory) Loaded 52 trusted CA certificates from the OS trust store.  
+2026-11-22 22:55:19 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-11-22 22:55:19 INFO  (AnalyzeHeadless) Headless startup complete (4551 ms)  
+2026-11-22 22:55:19 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-11-22 22:55:19 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\User\Desktop\izzy\decomp\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-22 22:55:19 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-22 22:55:19 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-22 22:55:20 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-22 22:55:24 DEBUG (SleighLanguage) Took 924ms (402ms inside lock) to initialize language C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-11-22 22:55:25 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /IZZY.EXE  
+2026-11-22 22:55:26 INFO  (HeadlessAnalyzer) REPORT: Execute script: FixSeg16.java   
+2026-11-22 22:55:29 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\izzy\decomp\ghidra_scripts\FixSeg16.java  
+2026-11-22 22:55:33 INFO  (GhidraScript) FixSeg16.java> FixSeg16: Code1 re-disassembled from 276 entries, recreated 276/276 functions  
+2026-11-22 22:55:35 WARN  (DecompileCallback) Decompiling 1000:2fce, pcode error at 1000:d88e: Could not follow disassembly flow into non-existing memory at 1000:d88e  
+2026-11-22 22:55:35 WARN  (DecompileCallback) Decompiling 1000:2fce, pcode error at 1000:d88c: Could not follow disassembly flow into non-existing memory at 1000:d88c  
+2026-11-22 22:55:35 WARN  (DecompileCallback) Decompiling 1000:4719, pcode error at 1000:efff: Could not follow disassembly flow into non-existing memory at 1000:efff  
+2026-11-22 22:55:35 WARN  (DecompileCallback) Decompiling 1000:4719, pcode error at 1000:ffff: Could not follow disassembly flow into non-existing memory at 1000:ffff  
+2026-11-22 22:55:35 WARN  (DecompileCallback) Decompiling 1000:4719, pcode error at 1000:ff00: Could not follow disassembly flow into non-existing memory at 1000:ff00  
+2026-11-22 22:55:40 INFO  (FormatStringAnalyzer) No functions detected that make variadic function calls with format strings containing format specifiers  
+2026-11-22 22:55:40 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    Call Convention ID                         0.008 secs
+    Call-Fixup Installer                       0.022 secs
+    Create Function                            0.044 secs
+    Data Reference                             0.001 secs
+    Decompiler Switch Analysis                 2.128 secs
+    Non-Returning Functions - Discovered       0.172 secs
+    Reference                                  0.129 secs
+    Scalar Operand References                  1.044 secs
+    Segmented X86 Calling Conventions          0.007 secs
+    Shared Return Calls                        0.115 secs
+    Stack                                      1.699 secs
+    Subroutine References                      0.066 secs
+    Variadic Function Signature Override       0.198 secs
+    X86 Function Callee Purge                  0.185 secs
+    x86 Constant Reference Analyzer            1.613 secs
+-----------------------------------------------------
+     Total Time   7 secs
+-----------------------------------------------------
+  
+2026-11-22 22:55:40 INFO  (GhidraScript) FixSeg16.java> FixSeg16: analysis updated  
+2026-11-22 22:55:40 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /IZZY.EXE  

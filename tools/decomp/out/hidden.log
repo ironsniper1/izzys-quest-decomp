@@ -1,0 +1,142 @@
+2026-11-23 00:56:53 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/User/Desktop/izzy/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-23 00:56:53 INFO  (LoggingInitialization) Using log file: C:\Users\User\Desktop\izzy\decomp\out\hidden.log  
+2026-11-23 00:56:53 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-23 00:56:53 INFO  (Preferences) Loading user preferences: C:\Users\User\Desktop\izzy\tools\ghidra_home\settings\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-23 00:56:53 INFO  (ClassSearcher) Searching for classes...  
+2026-11-23 00:56:55 INFO  (ClassSearcher) Class search complete (1894 ms)  
+2026-11-23 00:56:55 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-23 00:56:55 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-23 00:56:55 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-23 00:56:55 INFO  (DefaultTrustManagerFactory) Loaded 52 trusted CA certificates from the OS trust store.  
+2026-11-23 00:56:56 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-11-23 00:56:56 INFO  (AnalyzeHeadless) Headless startup complete (4587 ms)  
+2026-11-23 00:56:56 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-11-23 00:56:57 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\User\Desktop\izzy\decomp\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-23 00:56:57 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-23 00:56:57 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-23 00:56:57 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-23 00:57:01 DEBUG (SleighLanguage) Took 865ms (367ms inside lock) to initialize language C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-11-23 00:57:02 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /IZZY.EXE  
+2026-11-23 00:57:03 INFO  (HeadlessAnalyzer) REPORT: Execute script: FindHiddenFunctions.java   
+2026-11-23 00:57:06 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\izzy\decomp\ghidra_scripts\FindHiddenFunctions.java  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0010  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0308  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0724  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0754  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0766  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0b58  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:1068  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:12d4  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2a51  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2a60  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2a71  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2cec  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:4700  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:48a6  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:6364  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:6ed2  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:8204  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:8288  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:83be  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:9d80  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:a258  
+2026-11-23 00:57:07 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:54fc  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:5bfc  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6ca2  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6e14  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6efa  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6f7e  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:718e  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7290  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7334  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7408  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:75a2  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:76f0  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:77e4  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7978  
+2026-11-23 00:57:08 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7b42  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7bae  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7ea6  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7f4a  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7f9e  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:8604  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:8bb0  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:8e34  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:95ac  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:9614  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:970c  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:9780  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:97b8  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:97ea  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:984c  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:b940  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:b978  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bb2c  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bb9a  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bbde  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bc0a  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bcbc  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bd7e  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bfec  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:c186  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:c2d6  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:c3fc  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:1c26  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:1dc8  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:1eac  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:2674  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:6c5e  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:b87e  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:b928  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:b9e6  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1018:33fa  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1018:7a26  
+2026-11-23 00:57:09 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: new function at 1018:7ade  
+2026-11-23 00:57:15 INFO  (FormatStringAnalyzer) No functions detected that make variadic function calls with format strings containing format specifiers  
+2026-11-23 00:57:15 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    Call Convention ID                         0.003 secs
+    Call-Fixup Installer                       0.010 secs
+    Create Function                            0.071 secs
+    Data Reference                             0.000 secs
+    Decompiler Switch Analysis                 1.102 secs
+    Non-Returning Functions - Discovered       0.189 secs
+    Reference                                  0.085 secs
+    Scalar Operand References                  0.597 secs
+    Segmented X86 Calling Conventions          0.003 secs
+    Shared Return Calls                        0.075 secs
+    Stack                                      1.328 secs
+    Subroutine References                      0.101 secs
+    Variadic Function Signature Override       0.182 secs
+    X86 Function Callee Purge                  0.059 secs
+    x86 Constant Reference Analyzer            1.406 secs
+-----------------------------------------------------
+     Total Time   5 secs
+-----------------------------------------------------
+  
+2026-11-23 00:57:15 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: pass 0 created 73  
+2026-11-23 00:57:15 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: pass 1 created 0  
+2026-11-23 00:57:15 INFO  (GhidraScript) FindHiddenFunctions.java> FindHiddenFunctions: total 73 new functions  
+2026-11-23 00:57:15 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /IZZY.EXE  

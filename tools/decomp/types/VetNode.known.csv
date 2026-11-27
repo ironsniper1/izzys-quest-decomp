@@ -1,0 +1,12 @@
+﻿offset,type,count,name,comment
+0x0000,ptr:String,1,name,
+0x0004,int16,1,type,1 = script node; 2 = variable/group
+0x0006,int16,1,value,variable value (vet_GetVariable index < 1)
+0x0008,int16,1,jitter,random range: reads add rand()%(j+1) - rand()%(j+1)
+0x000a,int16,1,arrCount,number of int16 words in arr (elements = arrCount/2)
+0x000c,ptr:VetScript,1,script,type 1 only
+0x0010,ptr32,1,watchFn,called with the node index after vet_ExecStatement changes the variable
+0x0014,ptr32,1,watchCtx,
+0x0018,ptr32,1,builtinFn,VEP built-in handler (vet_RegisterBuiltin); called as NAME(arg)
+0x001c,ptr32,1,builtinCtx,
+0x0020,ptr32,1,arr,(value; jitter) int16 pairs for NAME[i]; i >= 1

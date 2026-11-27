@@ -1,0 +1,191 @@
+﻿address,status,reason
+1008:52f6,platform,WM_PAINT: GDI FillRect of the window borders + WinGBitBlt of the stage
+1008:5494,platform,clears the paint-pending flag (Stage+0x506) used by the WM_PAINT path
+1008:445e,platform,stage_Shutdown: releases GDI regions / WinG DC / palette
+1018:a1f6,platform,reads the system palette (GetPaletteEntries) into the palette tables
+1018:e934,platform,WinGBitBlt of the clip region to the window
+1020:0dd6,equivalent,dirty-rectangle bookkeeping; the port redraws the whole frame (same picture). Its anim_Step loop is in stage_FrameUpdate
+1020:1408,equivalent,builds the GDI clip region from dirty rects; full redraw instead
+1020:1620,equivalent,cursor save-under restore; full redraw draws the cursor last instead
+1020:17b4,equivalent,cursor save-under capture; full redraw draws the cursor last instead
+1020:1972,equivalent,draws the cursor over the save-under; stage_Compose draws slot 0x65 last
+1018:a88a,dead,stage_ColorDistance: no callers (the shadow-table builder 1018:9f3a computes the distance inline in 32 bits)
+1010:ab9e,platform,vetnode_ctor: C++ String/VetNode constructor (plain structs in the port)
+1010:acc4,platform,vetnode_ctor_size: C++ constructor
+1010:adfc,platform,vetnode_copy_ctor: C++ copy constructor
+1010:b684,platform,vetnode_dtor: C++ destructor
+1010:d1f8,platform,code_ctor: C++ constructor
+1010:d226,platform,code_dtor: C++ destructor
+1010:d262,platform,code_ctor_size: C++ constructor
+1010:d4f4,platform,code_Assign: C++ copy (VetCode is copied by value)
+1010:d5f2,platform,code_SetBytes: C++ buffer assignment
+1010:e89a,platform,vetnode_GetName: C++ accessor
+1010:e8b0,platform,vetnode_GetString1: C++ accessor
+1010:e8dc,platform,vetnode_AppendName: C++ accessor
+1010:8842,platform,wave_Init: waveOutGetDevCaps / chooses 16-bit stereo or 8-bit mono output
+1010:8a4e,platform,wave_Shutdown: waveOutClose
+1010:8bce,platform,wave_Pause: waveOutPause
+1010:8cce,platform,wave_PlayBuffer: waveOutOpen / PrepareHeader / Write
+1010:8a3e,platform,wave_GetState: output format (8 = 8-bit mono fallback; not reproduced)
+1010:5b62,equivalent,audio_GetChannelLimit: asset reference counting; the port's mixer copies its data
+1010:5ba0,equivalent,audio_SetChannelFile: asset reference counting; the port's mixer copies its data
+1010:5dd2,equivalent,audio_ReleaseChannel: asset reference counting; the port's mixer copies its data
+1008:b940,dead,cursor sprites: releases the 30 cursor-sprite resources; the table is never filled (the Windows cursor is used)
+1008:b978,dead,cursor sprites: clears the 30-entry table at UI +0x306e; nothing ever fills it
+1008:b9c0,dead,cursor sprites: selects a cursor sprite for slot 0x65; never succeeds (empty table)
+1008:baa8,dead,cursor sprites: moves slot 0x65; no cursor sprite is ever shown
+1008:bb2c,dead,cursor sprites: loads a cursor-sprite resource; never called with a non-zero id
+1008:bb9a,dead,cursor sprites: frees a cursor-sprite resource
+1008:bbde,dead,cursor sprites: frees all cursor-sprite resources
+1008:173a,platform,ABOUT dialog procedure
+1008:1794,platform,STARTUP dialog procedure (splash window paint)
+1008:20ba,platform,PATHDLG: developer dialog choosing the asset paths
+1008:2d72,platform,JUMPDLG: developer dialog jumping to a node (game logic: vet_jump_to)
+1008:2e1a,platform,GOBDLG: developer dialog loading takes from loose files
+1008:33da,platform,VARDLG: developer dialog setting a variable (game logic: vet_set_by_name)
+1008:7814,platform,EXITDLG dialog procedure
+1008:0328,platform,MENUPROC: the menu bar window
+1008:be5a,platform,TEXTPROC: the debug text window
+1008:bfec,platform,debug text window: destroy
+1008:c186,platform,debug text window: SetWindowText
+1008:7978,platform,WM_PAINT of the game window (stage_PaintBlank / borders)
+1008:77e4,platform,RealizePalette on WM_QUERYNEWPALETTE
+1008:6ca2,platform,UI destructor: frees windows / resources; closes MCI
+1008:c3fc,platform,UI scalar deleting destructor
+1010:2674,platform,C++ scalar deleting destructor
+1010:b87e,platform,C++ scalar deleting destructor
+1018:7a26,platform,C++ scalar deleting destructor
+1018:7ade,platform,C++ scalar deleting destructor
+1010:e8c6,platform,String accessor
+1008:c2d6,platform,debug: the developer's 'take started' window title / hot keys
+1010:32e6,equivalent,asset manager: unload a take (free its files / close the DAT); the port's cache frees files no slot uses
+1010:64f4,equivalent,asset manager: read a file from loose files or the DAT into global memory (the port reads synchronously: dat_read)
+1010:688e,equivalent,asset manager pump (idle): advances the background loads of the cue list; loads are synchronous in the port
+1010:a7ee,equivalent,asset manager: open the DAT on the right disc and start the next load; single-disc synchronous loads in the port
+1010:6c5e,equivalent,asset entry destructor (free memory / name)
+1010:7e44,equivalent,asset paths: builds the search path for a file type (the port reads the DAT groups)
+1010:7fb0,equivalent,asset paths: path setter
+1010:3152,equivalent,asset paths: resolve a MIDI file path for the MCI player (host MIDI in the port)
+1010:31a4,equivalent,asset paths: set the picture path
+1010:363a,equivalent,asset manager: find a loaded asset by name (the port's SceneCache lookup)
+1010:3798,equivalent,asset manager: advance pending loads
+1010:3866,equivalent,asset manager: evict cached assets when memory is short
+1010:395c,equivalent,asset manager: purge assets flagged for release
+1010:4664,equivalent,asset manager: query an asset's load state (the port's loads complete at once)
+1010:4768,equivalent,asset manager: release an asset reference
+1010:495e,equivalent,asset manager: queue an asset load (prefetch)
+1010:51e8,equivalent,asset manager: the loaded take buffer (the port's Scene.takeData)
+1010:5432,equivalent,asset manager: load a file by name and type (the port: game_read / scene_file)
+1010:5824,equivalent,asset: unlock global memory
+1010:61e0,equivalent,asset reference counting (asset_Release +1/-1 from the stage setters); the port's cache keeps files while a slot uses them
+1010:4f8c,equivalent,audio_LoadTrack: asset lookup returning data / length / handle (status 8 = loaded); the port reads at once
+1010:5870,equivalent,dat_ReadToGlobal: DAT read into global memory (the port: dat_read)
+1010:96b0,platform,cd_CheckDrive: GetDriveType / disc presence
+1010:9746,equivalent,DAT buffers free
+1010:97a6,equivalent,dat_Close (the port keeps the DAT open)
+1010:97ec,platform,dat_FindDisc: searches drives for IZZYCDn.DAT and asks for the disc
+1010:9a84,equivalent,dat_OpenByName: opens IZZYCDn.DAT (the port opens IZZYCD1.DAT once)
+1010:9bf6,equivalent,dat_GetCurrentDisc
+1010:a680,equivalent,dat_FindEntry (the port: dat_group_find)
+1010:a6f8,equivalent,dat_Open
+1010:23a6,equivalent,data source flag (DAT archive / loose files)
+1010:2478,equivalent,data source flag (DAT archive / loose files)
+1010:1b74,equivalent,take_PrefetchAssets: queues every Audio / Sfx / Back / Cel file of a take; loads are on demand in the port
+1010:3262,equivalent,take_UnloadTake (see 1010:32e6)
+1010:3aae,equivalent,take_ClearCueList (prefetch queue)
+1010:4d2a,equivalent,take_ProcessCueList (prefetch queue; sets take_SetMusicMode(1) when done)
+1010:5226,equivalent,take_ResetCounters (prefetch statistics)
+1010:7874,equivalent,cue_ctor (prefetch queue entry)
+1010:7942,equivalent,prefetch buffer free
+1010:3240,equivalent,take_GetLoaded: Game.loadState
+1010:3250,equivalent,take_SetLoaded: Game.loadState
+1008:5dac,equivalent,timer_Resume: the host supplies the 60 Hz clock to game_idle
+1008:5e14,equivalent,game_Pause: the host stops calling game_idle
+1010:8818,equivalent,timer_Ticks60: the host supplies the 60 Hz clock
+1008:cf94,platform,take_OpenTakeFile: debug log of executed statements
+1008:c1fe,platform,debug window title
+1008:5f7c,platform,C++ deleting destructor
+1010:2642,platform,C++ deleting destructor
+1010:2fe8,platform,TakePlayer destructor
+1010:6c24,platform,C++ deleting destructor
+1010:6d6c,platform,C++ deleting destructor
+1010:da5c,platform,C++ deleting destructor
+1018:7b2c,platform,C++ deleting destructor
+1010:3104,platform,dlg_SetPathA: setter of a search path for loose files (developer path dialog)
+1010:311e,platform,dlg_SetPath218: setter of a search path for loose files (developer path dialog)
+1010:3138,platform,dlg_SetPathB: setter of a search path for loose files (developer path dialog)
+1010:3170,platform,dlg_SetPathC: setter of a search path for loose files (developer path dialog)
+1010:318a,platform,dlg_SetPath110: setter of a search path for loose files (developer path dialog)
+1010:31be,platform,dlg_SetPath194: setter of a search path for loose files (developer path dialog)
+1010:31d8,platform,dlg_SetPath29c: setter of a search path for loose files (developer path dialog)
+1010:31f2,platform,dlg_SetPath320: setter of a search path for loose files (developer path dialog)
+1010:320c,platform,dlg_SetPathD: setter of a search path for loose files (developer path dialog)
+1010:3226,platform,dlg_SetPath08c: setter of a search path for loose files (developer path dialog)
+1010:7f02,platform,config_SetPathC: setter of a search path for loose files (developer path dialog)
+1010:7f3c,platform,config_SetPathB: setter of a search path for loose files (developer path dialog)
+1010:7f76,platform,config_SetPathA: setter of a search path for loose files (developer path dialog)
+1010:7fea,platform,config_SetPath218: setter of a search path for loose files (developer path dialog)
+1010:8024,platform,config_SetPath110: setter of a search path for loose files (developer path dialog)
+1010:805e,platform,config_SetPath194: setter of a search path for loose files (developer path dialog)
+1010:8098,platform,config_SetPath29c: setter of a search path for loose files (developer path dialog)
+1010:80d2,platform,config_SetPath320: setter of a search path for loose files (developer path dialog)
+1010:8134,platform,config_SetPathD: setter of a search path for loose files (developer path dialog)
+1010:816c,platform,config_SetPath29cB: setter of a search path for loose files (developer path dialog)
+1010:81a6,platform,config_SetPath08c: setter of a search path for loose files (developer path dialog)
+1010:81e0,platform,config_SetPath08cB: setter of a search path for loose files (developer path dialog)
+1010:72ca,platform,list_ctor: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:72e4,platform,list_RemoveAll: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:731c,platform,list_RemoveHead: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:732e,platform,list_GetHead: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:7340,platform,list_Prev: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:737a,platform,list_Next: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:73b4,platform,list_InsertBefore: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:748a,platform,list_InsertAfter: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:7566,platform,list_AddTail: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:766c,platform,list_Find: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:7758,platform,list_GetData: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:7778,platform,list_DeleteHead: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:7792,platform,list_RemoveNode: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:878a,platform,ref_ctor: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:87a4,platform,ref_Clear: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:87d6,platform,ref_SetFirst: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:87e8,platform,ref_SwapSecond: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:aab4,platform,callback_Thunk0c: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:aac6,platform,callback_Thunk0e: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:aadc,platform,callback_Thunk0a: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:aaee,platform,str_ctor: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:af20,platform,str_CharAt: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:af58,platform,str_GetData: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:af6a,platform,str_Length: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:af78,platform,str_IsEmpty: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:af8c,platform,str_Clear: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:af9c,platform,str_Equals: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:b022,platform,str_EqualsNoCase: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:b090,platform,str_EqualsAlt: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:b118,platform,str_Compare: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:b19a,platform,str_Assign: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:b294,platform,str_AppendCStr: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:b398,platform,str_Concat: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:b492,platform,str_AssignCStr: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1010:dab4,equivalent,rect_Subtract: dirty-rectangle arithmetic (the port redraws the whole frame)
+1010:dbe2,platform,util_Nop: C++ container / string / callback plumbing (plain C strings and arrays in the port)
+1008:0000,platform,WinMain prologue (MemManInfo / startup jump; Ghidra decodes it as data) - the host's main() replaces it
+1008:1826,platform,app_LoadPaletteResource: builds the identity LOGPALETTE for the window from a resource (the stage palette comes from the first background - stage.c)
+1008:1e22,platform,app_LocateGameFiles: GetDriveType search for the CD holding IZZY.DIR / IZZY.VEP / IZZYCD1.DAT; the port takes the game folder (game_open)
+1008:59fc,equivalent,app_Shutdown: MIDI pause (UI +0x24(4)) and releasing the engine objects - app_close / game_close
+1008:c9c8,equivalent,TakePlayer constructor body: playMode 1 / takeMode 0 and the five VM callbacks 1010:b8d6 b8ee b928 b996 b9e6 - game_open
+1008:cb80,platform,closes the debug log stream (DS:0274 debug mode only)
+1010:23b4,platform,take_SetPlayMode(0) on CD removal (WM 0x402/0x403 from app_LocateGameFiles): finish frames / stop audio / close IZZYCD1.DAT
+1018:106c,platform,vet_SetCallbackB2: installs the debug-trace callback 1010:b9e6 (DS:0274 only)
+1010:b9e6,platform,debug trace: opens the TEXTPROC window and appends the statement text (DS:0274 only)
+1008:beb8,platform,ui_CreateTextWindow: the debug trace window (TEXTPROC; DS:0274 only)
+1008:c052,platform,ui_SetText: appends to the 15000-byte debug trace buffer (DS:0274 only)
+1008:769e,equivalent,UI +0xf8: clears the cursor-busy flag +0x450 unless a modal (+0x58) is up - the port has no busy cursor
+1008:788e,platform,UI +0xec game_FatalMessage: MessageBeep + MessageBox(text, "Izzy Program Error") + PostMessage(0x401) - asset errors are reported through take/scene return codes
+1008:78dc,platform,UI +0xe8 game_AskExit: EXITDLG dialog after a VET runtime error (Continue resumes / Exit posts 0x403) - VetVM.onError
+1008:7964,dead,UI +0xe4: empty method
+1008:d0a2,dead,game_ReloadVep: recompile IZZY.VEP (1018:6196) and restart - the development reload; IZZY.VEP does not ship
+1008:d080,platform,TakePlayer +0x184 = Game +0x2e (run-from-CD mode): picks the AVI folder in 1010:7b6c
+1008:d092,platform,reads TakePlayer +0x184 (see 1008:d080)
+1010:810c,platform,sets the asset loader's +0x5b4 (4 = read buffer count while a take loads)
+1010:8120,platform,sets the asset loader's +0x5b5 (1 = loading)

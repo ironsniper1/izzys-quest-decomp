@@ -1,0 +1,782 @@
+address	name	block	size	ncallers	callers	callees	apis	strings
+1000:0010	FUN_1000_0010	Code1	40	1	FUN_1010_924a			
+1000:0038	audio_MixU8	Code1	308	1	FUN_1010_924a			
+1000:0170	audio_MixS16	Code1	403	1	FUN_1010_924a			
+1000:0308	FUN_1000_0308	Code1	40	1	FUN_1010_924a			
+1000:0330	audio_CopyU8	Code1	193	1	FUN_1010_924a			
+1000:03f8	audio_Convert16to8	Code1	293	1	FUN_1010_924a			
+1000:05ea	_lseek	Code1	212	10	FUN_1010_64f4 FUN_1010_a7ee _filelength _flsbuf _fstat dat_OpenGroup dat_ReadFile lib_crt_1000_1dda lib_crt_1000_1e42 lib_crt_1000_807a	__dosretax	DOS3CALL	
+1000:06c6	atof	Code1	92	1	lib_fp_1000_414c	_fstrlen lib_crt_1000_4842		
+1000:0724	FUN_1000_0724	Code1	18	0				
+1000:0736	tolower	Code1	29	1	app_RunDialog			
+1000:0754	FUN_1000_0754	Code1	18	0				
+1000:0766	FUN_1000_0766	Code1	29	1	FUN_1008_7408			
+1000:0784	crt_abort	Code1	33	1	lib_crt_1000_a336		FATALAPPEXIT	
+1000:07a6	__aFahdiff	Code1	32	15	LoadAudioCmnd LoadAviCmnd LoadBackCmnd LoadCelCmnd LoadDropCmnd LoadFadeCmnd LoadGridCmnd LoadPalCmnd LoadPathCmnd LoadShowCmnd LoadSpotCmnd LoadStarCmnd LoadsfxCmnd _fmemmove lib_crt_1000_6c4a			
+1000:07c6	sprintf	Code1	109	14	FUN_1008_8604 FUN_1008_8e34 FUN_1010_64f4 FUN_1010_688e anim_LoadCelPack take_ExecuteStatement take_LoadTake take_ResetCounters vep_Compile vep_CompileNode vep_ParseNodeHeader vet_EnterNode vet_LoadGame vet_LoadOrCompile	_flsbuf _output		
+1000:0834	_filelength	Code1	152	1	dat_LookupTake	_lseek		
+1000:08ce	lib_crt_1000_08ce	Code1	50	1	?MAINWNDPROC@@ZCJIIIJ@Z			
+1000:0900	lib_crt_1000_0900	Code1	52	2	?PATHDLG@@ZCHIIGJ@Z __dtoxmode			
+1000:0934	_fmemmove	Code1	202	3	dat_LookupTake lib_crt_1000_1e42 lib_crt_1000_4d2c	__aFahdiff		
+1000:09fe	__aFldiv	Code1	217	1	timer_Update	__aFlmul		
+1000:0ad8	srand	Code1	24	3	vet_NewGame vet_Start vet_VM_ctor			
+1000:0af0	rand	Code1	51	10	FUN_1008_7408 FUN_1018_33fa vepfn_HIDE_EASTER_EGGS vepfn_NEXT_COMPETITION vepfn_NEXT_MEDAL vepfn_RND vet_EvalVariableRef vet_RandomPickA vet_RandomPickB vet_RandomString	__aFlmul		
+1000:0b24	_mkdir	Code1	14	0				
+1000:0b32	_chdir	Code1	38	2	?MAINWNDPROC@@ZCJIIIJ@Z ?PATHDLG@@ZCHIIGJ@Z	__dosret0	DOS3CALL	
+1000:0b58	FUN_1000_0b58	Code1	64	0			DOS3CALL	
+1000:0b98	_getdrive	Code1	42	3	_stat lib_crt_1000_3b5e lib_crt_1000_6a84		DOS3CALL	
+1000:0bc2	_chdrive	Code1	73	2	?MAINWNDPROC@@ZCJIIIJ@Z ?PATHDLG@@ZCHIIGJ@Z		DOS3CALL	
+1000:0c0c	_fstat	Code1	352	2	dat_ReadFile video_Prepare	_lseek intdosx lib_crt_1000_398a		
+1000:0d6e	__dtoxmode	Code1	227	1	_stat	lib_crt_1000_0900 lib_crt_1000_3a88		
+1000:0e52	_stat	Code1	427	3	FUN_1010_1eac app_LocateGameFiles vet_NeedsRecompile	__dtoxmode _dos_drivevalid _dos_findfirst _fstrlen _getdrive lib_crt_1000_398a lib_crt_1000_3ace lib_crt_1000_3b5e		
+1000:1000	_dos_drivevalid	Code1	65	1	_stat	lib_dos_1000_390c		
+1000:1042	_unlink	Code1	38	2	lib_crt_1000_7e62 vet_NeedsRecompile	__dosret0	DOS3CALL	
+1000:1068	FUN_1000_1068	Code1	18	0				
+1000:107a	_dos_findfirst	Code1	122	3	_stat dat_FindDisc dat_OpenGroup	lib_crt_1000_2e73	DOS3CALL	
+1000:118e	__aFlmul	Code1	50	5	__aFldiv lib_crt_1000_398a lib_crt_1000_6792 lib_shi_1000_9b1a rand			
+1000:11c0	__aFuldiv	Code1	95	1	lib_shi_1000_857c			
+1000:1220	lib_crt_1000_1220	Code1	50	2	FUN_1010_7e44 video_PlayAvi			
+1000:1252	_fstricmp	Code1	69	21	FUN_1008_8e34 FUN_1008_c2d6 FUN_1010_32e6 asset_Release assetmgr_Find assetmgr_LoadAsset72c2 assetmgr_Query assetmgr_Release audio_GetChannelLimit audio_LoadTrack audio_ReleaseChannel dat_FindDisc dat_FindEntry dat_LookupTake dat_OpenGroup dat_ReadFile sfx_Register take_OpenTakeFile take_ProcessCueList vet_LoadState vet_Step			
+1000:1298	_fstrncmp	Code1	59	1	anim_LoadCelPack			
+1000:12d4	FUN_1000_12d4	Code1	42	1	FUN_1010_688e			
+1000:12fe	_fstrrchr	Code1	52	11	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z FUN_1010_1eac FUN_1010_6c5e assetmgr_LoadFile dat_LookupTake dat_OpenByName path_Resolve take_LoadTake take_OpenTakeFile take_ResetCounters			
+1000:1332	_fstrnicmp	Code1	88	2	FUN_1010_6c5e path_Resolve			
+1000:138a	__vec_ctor	Code1	41	1	vet_Reset			
+1000:13d0	crt_fp_thunk_a	Code1	6	2	anim_ApplyScale stage_UpdatePaletteFade	lib_fp_1000_46ba		
+1000:13db	crt_fp_thunk_b	Code1	5	1	anim_UpdateMotion			
+1000:13e0	_ftol	Code1	61	3	anim_ApplyScale anim_UpdateMotion anim_UpdatePath			
+1000:1432	ios_ctor	Code1	84	20	istream_ctor lib_ios_1000_2060 lib_ios_1000_20ee lib_ios_1000_21bc lib_ios_1000_224e lib_ios_1000_24ca lib_ios_1000_2558 lib_ios_1000_2626 lib_ios_1000_26b8 lib_ios_1000_4f5c lib_ios_1000_502c lib_ios_1000_50e6 lib_ios_1000_55a0 lib_ios_1000_55f6 lib_ios_1000_57fe lib_ios_1000_58ac lib_ios_1000_5952 lib_ios_1000_5a30 lib_ios_1000_5a86 ostream_ctor			
+1000:1486	ios_ctor_streambuf	Code1	99	0				
+1000:14ea	ios_ctor_copy	Code1	56	0		ios_assign		
+1000:1522	ios_dtor	Code1	110	14	?MAINWNDPROC@@ZCJIIIJ@Z FUN_1000_8204 FUN_1000_8288 app_CloseLogStream lib_ios_1000_50e6 lib_ios_1000_5952 lib_ios_1000_80ba lib_ios_1000_8112 lib_ios_1000_8154 lib_ios_1000_81c2 lib_ios_1000_8246 vep_CompileFile vep_ReadSourceFile vet_LoadOrCompile			
+1000:1590	ios_init	Code1	113	6	istream_ctor lib_ios_1000_502c lib_ios_1000_50e6 lib_ios_1000_58ac lib_ios_1000_5952 ostream_ctor			
+1000:1602	ios_assign	Code1	133	3	ios_ctor_copy lib_ios_1000_50e6 lib_ios_1000_5952			
+1000:1688	ios_xalloc	Code1	156	0		operator_delete operator_new		
+1000:1736	istream_get	Code1	98	2	str_ReadFromStream vep_ReadChar	istream_ipfx lib_crt_1000_4e74		
+1000:179a	istream_get_char	Code1	105	0		istream_ipfx lib_crt_1000_4e74		
+1000:1804	istream_read	Code1	111	5	FUN_1008_7334 code_ReadFromStream vet_LoadGame vet_LoadState vet_ReadCompiled	istream_ipfx		
+1000:1874	istream_getline	Code1	278	1	vep_ReadSourceLine	istream_ipfx lib_crt_1000_4ece lib_crt_1000_4f22		
+1000:198e	ostream_put	Code1	183	0		ostream_opfx ostream_osfx		
+1000:1a46	ostream_write	Code1	110	6	FUN_1008_7290 code_WriteToStream str_AppendChar vet_SaveGame vet_SaveVariables vet_WriteCompiled	ostream_opfx ostream_osfx		
+1000:1ab4	filebuf_ctor	Code1	50	4	lib_ios_1000_2060 lib_ios_1000_20ee lib_ios_1000_24ca lib_ios_1000_2558	streambuf_ctor		
+1000:1ae6	filebuf_ctor_fd	Code1	51	2	lib_ios_1000_21bc lib_ios_1000_2626	streambuf_ctor		
+1000:1b1a	filebuf_ctor_fd_buf	Code1	70	2	lib_ios_1000_224e lib_ios_1000_26b8	lib_ios_1000_1fda streambuf_ctor		
+1000:1b60	filebuf_dtor	Code1	57	1	lib_crt_1000_80e6	filebuf_close lib_crt_1000_1e42 lib_ios_1000_49dc		
+1000:1b9a	filebuf_close	Code1	87	4	filebuf_dtor filebuf_open lib_ios_1000_2476 lib_ios_1000_28e0	_close		
+1000:1bf4	lib_crt_1000_1bf4	Code1	231	0		_write lib_crt_1000_1e42 lib_crt_1000_4c14		
+1000:1cdc	lib_crt_1000_1cdc	Code1	252	0		lib_crt_1000_1e42 lib_crt_1000_4c14 lib_dos_1000_34fc		
+1000:1dda	lib_crt_1000_1dda	Code1	99	0		_lseek lib_crt_1000_1e42		
+1000:1e42	lib_crt_1000_1e42	Code1	407	4	filebuf_dtor lib_crt_1000_1bf4 lib_crt_1000_1cdc lib_crt_1000_1dda	_fmemmove _lseek _write		
+1000:1fda	lib_ios_1000_1fda	Code1	130	1	filebuf_ctor_fd_buf	streambuf_setb		
+1000:2060	lib_ios_1000_2060	Code1	141	2	?MAINWNDPROC@@ZCJIIIJ@Z vet_LoadOrCompile	filebuf_ctor ios_ctor istream_ctor operator_new		
+1000:20ee	lib_ios_1000_20ee	Code1	205	2	vep_CompileFile vep_ReadSourceFile	filebuf_ctor filebuf_open ios_ctor istream_ctor operator_new		
+1000:21bc	lib_ios_1000_21bc	Code1	144	0		filebuf_ctor_fd ios_ctor istream_ctor operator_new		
+1000:224e	lib_ios_1000_224e	Code1	153	0		filebuf_ctor_fd_buf ios_ctor istream_ctor operator_new		
+1000:22e8	ifstream_vbase_dtor	Code1	44	5	?MAINWNDPROC@@ZCJIIIJ@Z lib_ios_1000_8112 vep_CompileFile vep_ReadSourceFile vet_LoadOrCompile	istream_dtor		
+1000:2314	lib_crt_1000_2314	Code1	167	0				
+1000:23bc	lib_crt_1000_23bc	Code1	65	0		lib_ios_1000_5e4e		
+1000:23fe	lib_ios_1000_23fe	Code1	118	2	?MAINWNDPROC@@ZCJIIIJ@Z vet_LoadOrCompile	filebuf_open		
+1000:2476	lib_ios_1000_2476	Code1	83	1	?MAINWNDPROC@@ZCJIIIJ@Z	filebuf_close		
+1000:24ca	lib_ios_1000_24ca	Code1	141	2	?MAINWNDPROC@@ZCJIIIJ@Z app_ParseSettingsStream	filebuf_ctor ios_ctor operator_new ostream_ctor		
+1000:2558	lib_ios_1000_2558	Code1	205	1	vet_LoadOrCompile	filebuf_ctor filebuf_open ios_ctor operator_new ostream_ctor		
+1000:2626	lib_ios_1000_2626	Code1	144	0		filebuf_ctor_fd ios_ctor operator_new ostream_ctor		
+1000:26b8	lib_ios_1000_26b8	Code1	153	0		filebuf_ctor_fd_buf ios_ctor operator_new ostream_ctor		
+1000:2752	ofstream_vbase_dtor	Code1	44	4	?MAINWNDPROC@@ZCJIIIJ@Z app_CloseLogStream lib_ios_1000_8154 vet_LoadOrCompile	ostream_dtor		
+1000:277e	lib_crt_1000_277e	Code1	167	0				
+1000:2826	lib_crt_1000_2826	Code1	65	0		lib_ios_1000_5e4e		
+1000:2868	lib_ios_1000_2868	Code1	118	1	?MAINWNDPROC@@ZCJIIIJ@Z	filebuf_open		
+1000:28e0	lib_ios_1000_28e0	Code1	83	1	?MAINWNDPROC@@ZCJIIIJ@Z	filebuf_close		
+1000:2934	lib_crt_1000_2934	Code1	44	0		app_CheckMemory		
+1000:2960	_dos_getvect	Code1	227	0		lib_crt_1000_2b0a lib_crt_1000_6106 lib_crt_1000_6194	DOS3CALL	
+1000:2a43	lib_dos_1000_2a43	Code1	14	0				
+1000:2a51	FUN_1000_2a51	Code1	15	0				
+1000:2a60	FUN_1000_2a60	Code1	17	0				
+1000:2a71	FUN_1000_2a71	Code1	112	0		lib_crt_1000_2b0a lib_crt_1000_60fa lib_dos_1000_2ae1	DOS3CALL	
+1000:2ae1	lib_dos_1000_2ae1	Code1	41	1	FUN_1000_2a71		DOS3CALL __FPMATH	
+1000:2b0a	lib_crt_1000_2b0a	Code1	19	2	FUN_1000_2a71 _dos_getvect			
+1000:2b1e	lib_crt_1000_2b1e	Code1	35	1	_amsg_exit	lib_crt_1000_2e29		
+1000:2cec	FUN_1000_2cec	Code1	185	0		FUN_1000_6166	GETDOSENVIRONMENT	"@_C_FILE_INFO="
+1000:2db0	_amsg_exit	Code1	66	5	FUN_1000_48a6 FUN_1000_6166 crt_FatalThunk lib_crt_1000_6106 lib_crt_1000_612c	_NMSG_WRITE lib_crt_1000_2b1e lib_crt_1000_2e29	FATALAPPEXIT FATALEXIT	
+1000:2df2	_NMSG_WRITE	Code1	55	2	_amsg_exit lib_crt_1000_2e29			"<<NMSG>>ABNORMAL PROGRAM TERMINATION"
+1000:2e29	lib_crt_1000_2e29	Code1	61	2	_amsg_exit lib_crt_1000_2b1e	_NMSG_WRITE crt_FatalThunk		
+1000:2e66	__dosret0	Code1	13	3	_chdir _close _unlink			
+1000:2e73	lib_crt_1000_2e73	Code1	18	2	_dos_findfirst lib_dos_1000_76b8	__dosmaperr		
+1000:2e85	__dosretax	Code1	18	6	FUN_1000_6364 _lseek _write _write_flushlf _write_raw lib_dos_1000_34fc	__dosmaperr		
+1000:2e97	lib_crt_1000_2e97	Code1	6	2	intdosx lib_dos_1000_390c	__dosmaperr		
+1000:2e9d	__dosmaperr	Code1	38	3	__dosretax lib_crt_1000_2e73 lib_crt_1000_2e97			
+1000:2ec4	_flsbuf	Code1	250	2	lib_crt_1000_341d sprintf	_lseek _write lib_crt_1000_61a4		
+1000:2fce	_output	Code1	1051	1	sprintf	lib_crt_1000_33e9 lib_crt_1000_33f2 lib_crt_1000_3400 lib_crt_1000_344e lib_crt_1000_346c lib_crt_1000_3488 lib_crt_1000_34b9 lib_crt_1000_6106 lib_crt_1000_612c		
+1000:33e9	lib_crt_1000_33e9	Code1	9	2	_output lib_crt_1000_3400			
+1000:33f2	lib_crt_1000_33f2	Code1	14	2	_output lib_crt_1000_3400			
+1000:3400	lib_crt_1000_3400	Code1	29	1	_output	lib_crt_1000_33e9 lib_crt_1000_33f2		
+1000:341d	lib_crt_1000_341d	Code1	49	2	lib_crt_1000_344e lib_crt_1000_346c	_flsbuf		
+1000:344e	lib_crt_1000_344e	Code1	30	1	_output	lib_crt_1000_341d		
+1000:346c	lib_crt_1000_346c	Code1	28	1	_output	lib_crt_1000_341d		
+1000:3488	lib_crt_1000_3488	Code1	49	1	_output			
+1000:34b9	lib_crt_1000_34b9	Code1	11	1	_output			
+1000:34c4	_close	Code1	55	2	filebuf_close lib_crt_1000_7e62	__dosret0	DOS3CALL	
+1000:34fc	lib_dos_1000_34fc	Code1	376	1	lib_crt_1000_1cdc	__dosretax crt_FatalThunk	DOS3CALL	
+1000:3674	_write	Code1	231	4	_flsbuf lib_crt_1000_1bf4 lib_crt_1000_1e42 lib_crt_1000_624c	__dosretax _write_flushlf _write_raw lib_crt_1000_612c lib_crt_1000_6634	DOS3CALL	
+1000:375b	_write_flushlf	Code1	128	1	_write	__dosretax crt_FatalThunk	DOS3CALL	
+1000:37db	_write_raw	Code1	83	1	_write	__dosretax crt_FatalThunk	DOS3CALL	
+1000:382e	_fstrlen	Code1	25	6	_stat atof lib_crt_1000_3b5e lib_crt_1000_5b0e lib_crt_1000_6a84 lib_crt_1000_7094			
+1000:3848	lib_crt_1000_3848	Code1	86	0				
+1000:389e	intdosx	Code1	109	1	_fstat	lib_crt_1000_2e97	DOS3CALL	
+1000:390c	lib_dos_1000_390c	Code1	125	2	_dos_drivevalid lib_crt_1000_6a84	lib_crt_1000_2e97	DOS3CALL	
+1000:398a	lib_crt_1000_398a	Code1	253	2	_fstat _stat	__aFlmul lib_crt_1000_6776 lib_crt_1000_68e0		
+1000:3a88	lib_crt_1000_3a88	Code1	69	1	__dtoxmode			
+1000:3ace	lib_crt_1000_3ace	Code1	94	1	_stat			
+1000:3b2c	atexit	Code1	45	15	take_CompileVepExpr vep_ClassifyStatement vep_CompileNode vep_CompileStatement vepfn_MedalHelper vet_ExecStatement vet_FindVariable vet_InitGlobals vet_InitRuntimeNames vet_LoadGame vet_RandomString vet_RegisterBuiltin vet_SetNamedVariable vet_Start vet_Step			
+1000:3b5e	lib_crt_1000_3b5e	Code1	826	1	_stat	_fstrlen _getdrive lib_crt_1000_6a66 lib_crt_1000_6a84 lib_shi_1000_99d4 lib_shi_1000_9a04		
+1000:401a	lib_crt_1000_401a	Code1	118	0				
+1000:4090	lib_crt_1000_4090	Code1	129	0				
+1000:4114	lib_fp_1000_4114	Code1	54	0				
+1000:414c	lib_fp_1000_414c	Code1	87	0		atof		
+1000:41a4	lib_crt_1000_41a4	Code1	405	2	lib_crt_1000_433c lib_crt_1000_45e8	lib_crt_1000_4656 lib_crt_1000_6648 lib_crt_1000_6bc6 lib_crt_1000_6e7c		
+1000:433c	lib_crt_1000_433c	Code1	52	1	lib_crt_1000_4508	lib_crt_1000_41a4		
+1000:4370	lib_crt_1000_4370	Code1	356	2	lib_crt_1000_44d6 lib_crt_1000_45e8	lib_crt_1000_4656 lib_crt_1000_6648 lib_crt_1000_6c02 lib_crt_1000_6e7c		
+1000:44d6	lib_crt_1000_44d6	Code1	49	1	lib_crt_1000_4508	lib_crt_1000_4370		
+1000:4508	lib_crt_1000_4508	Code1	221	1	lib_crt_1000_45e8	lib_crt_1000_433c lib_crt_1000_44d6 lib_crt_1000_6648 lib_crt_1000_6e7c		
+1000:45e8	lib_crt_1000_45e8	Code1	108	0		lib_crt_1000_41a4 lib_crt_1000_4370 lib_crt_1000_4508		
+1000:4656	lib_crt_1000_4656	Code1	51	2	lib_crt_1000_41a4 lib_crt_1000_4370	lib_crt_1000_6bac lib_crt_1000_6c4a		
+1000:468a	lib_fp_1000_468a	Code1	48	0		crt_math_exit lib_fp_1000_6d56		
+1000:46ba	lib_fp_1000_46ba	Code1	37	1	crt_fp_thunk_a	crt_math_exit lib_fp_1000_6d14		
+1000:46e6	crt_math_2arg_entry	Code1	26	0		lib_fp_1000_6d56		
+1000:4700	FUN_1000_4700	Code1	25	0		lib_fp_1000_6d14		
+1000:4719	crt_math_exit	Code1	158	2	lib_fp_1000_468a lib_fp_1000_46ba			
+1000:4842	lib_crt_1000_4842	Code1	99	1	atof	lib_fp_1000_6e14		
+1000:48a6	FUN_1000_48a6	Code1	36	0		_amsg_exit lib_crt_1000_6194		
+1000:48ca	streambuf_ctor	Code1	105	3	filebuf_ctor filebuf_ctor_fd filebuf_ctor_fd_buf			
+1000:4934	lib_ios_1000_4934	Code1	168	0				
+1000:49dc	lib_ios_1000_49dc	Code1	82	2	filebuf_dtor lib_crt_1000_8196	lib_crt_1000_4bd8 operator_delete		
+1000:4a2e	lib_crt_1000_4a2e	Code1	101	0				
+1000:4a96	lib_crt_1000_4a96	Code1	121	0				
+1000:4b10	lib_crt_1000_4b10	Code1	198	0		lib_crt_1000_69b4		
+1000:4bd8	lib_crt_1000_4bd8	Code1	59	1	lib_ios_1000_49dc			
+1000:4c14	lib_crt_1000_4c14	Code1	70	2	lib_crt_1000_1bf4 lib_crt_1000_1cdc			
+1000:4c5c	lib_ios_1000_4c5c	Code1	66	0		operator_new streambuf_setb		
+1000:4c9e	streambuf_setb	Code1	99	4	filebuf_open lib_ios_1000_1fda lib_ios_1000_4c5c lib_ios_1000_5e4e	operator_delete		
+1000:4d0a	lib_crt_1000_4d0a	Code1	33	0				
+1000:4d2c	lib_crt_1000_4d2c	Code1	179	0		_fmemmove		
+1000:4de2	lib_crt_1000_4de2	Code1	142	1	lib_crt_1000_5538			
+1000:4e74	lib_crt_1000_4e74	Code1	89	2	istream_get istream_get_char			
+1000:4ece	lib_crt_1000_4ece	Code1	84	2	istream_getline lib_ios_1000_5306			
+1000:4f22	lib_crt_1000_4f22	Code1	57	4	istream_getline lib_crt_1000_5538 lib_ios_1000_5306 lib_ios_1000_5400			
+1000:4f5c	lib_ios_1000_4f5c	Code1	89	1	lib_ios_1000_55a0	ios_ctor		
+1000:4fb6	istream_ctor	Code1	117	5	lib_ios_1000_2060 lib_ios_1000_20ee lib_ios_1000_21bc lib_ios_1000_224e lib_ios_1000_55f6	ios_ctor ios_init		
+1000:502c	lib_ios_1000_502c	Code1	147	0		ios_ctor ios_init		
+1000:50c0	istream_dtor	Code1	37	3	ifstream_vbase_dtor lib_ios_1000_5652 lib_ios_1000_81c2			
+1000:50e6	lib_ios_1000_50e6	Code1	239	0		ios_assign ios_ctor ios_dtor ios_init		
+1000:51d6	istream_ipfx	Code1	300	6	istream_get istream_get_char istream_getline istream_read lib_ios_1000_5306 lib_ios_1000_5400	lib_crt_1000_5538 lib_crt_1000_57b4		
+1000:5306	lib_ios_1000_5306	Code1	248	0		istream_ipfx lib_crt_1000_4ece lib_crt_1000_4f22		
+1000:5400	lib_ios_1000_5400	Code1	61	0		istream_ipfx lib_crt_1000_4f22		
+1000:543e	lib_crt_1000_543e	Code1	175	0				
+1000:54ee	lib_crt_1000_54ee	Code1	74	0				
+1000:5538	lib_crt_1000_5538	Code1	102	1	istream_ipfx	lib_crt_1000_4de2 lib_crt_1000_4f22		
+1000:55a0	lib_ios_1000_55a0	Code1	86	0		ios_ctor lib_ios_1000_4f5c		
+1000:55f6	lib_ios_1000_55f6	Code1	92	0		ios_ctor istream_ctor		
+1000:5652	lib_ios_1000_5652	Code1	44	1	FUN_1000_8204	istream_dtor		
+1000:567e	ostream_opfx	Code1	76	3	lib_ios_1000_5774 ostream_put ostream_write	lib_crt_1000_57b4		
+1000:56cc	ostream_osfx	Code1	168	3	lib_ios_1000_5774 ostream_put ostream_write	lib_crt_1000_61f0		
+1000:5774	lib_ios_1000_5774	Code1	63	0		lib_crt_1000_5b0e ostream_opfx ostream_osfx		
+1000:57b4	lib_crt_1000_57b4	Code1	74	2	istream_ipfx ostream_opfx			
+1000:57fe	lib_ios_1000_57fe	Code1	78	1	lib_ios_1000_5a30	ios_ctor		
+1000:584c	ostream_ctor	Code1	96	5	lib_ios_1000_24ca lib_ios_1000_2558 lib_ios_1000_2626 lib_ios_1000_26b8 lib_ios_1000_5a86	ios_ctor ios_init		
+1000:58ac	lib_ios_1000_58ac	Code1	128	0		ios_ctor ios_init		
+1000:592c	ostream_dtor	Code1	37	3	lib_ios_1000_5ae2 lib_ios_1000_8246 ofstream_vbase_dtor			
+1000:5952	lib_ios_1000_5952	Code1	222	0		ios_assign ios_ctor ios_dtor ios_init		
+1000:5a30	lib_ios_1000_5a30	Code1	86	0		ios_ctor lib_ios_1000_57fe		
+1000:5a86	lib_ios_1000_5a86	Code1	92	0		ios_ctor ostream_ctor		
+1000:5ae2	lib_ios_1000_5ae2	Code1	44	1	FUN_1000_8288	ostream_dtor		
+1000:5b0e	lib_crt_1000_5b0e	Code1	829	1	lib_ios_1000_5774	_fstrlen		
+1000:5e4e	lib_ios_1000_5e4e	Code1	138	2	lib_crt_1000_23bc lib_crt_1000_2826	operator_new streambuf_setb		
+1000:5eda	filebuf_open	Code1	430	4	lib_ios_1000_20ee lib_ios_1000_23fe lib_ios_1000_2558 lib_ios_1000_2868	filebuf_close lib_dos_1000_634c operator_new streambuf_setb		
+1000:608e	lib_crt_1000_608e	Code1	104	0		lib_crt_1000_66f6		
+1000:60fa	lib_crt_1000_60fa	Code1	5	1	FUN_1000_2a71			
+1000:60ff	crt_FatalThunk	Code1	6	6	_write_flushlf _write_raw lib_crt_1000_2e29 lib_crt_1000_7e62 lib_dos_1000_34fc lib_dos_1000_6a18	_amsg_exit		
+1000:6106	lib_crt_1000_6106	Code1	6	2	_dos_getvect _output	_amsg_exit		
+1000:612c	lib_crt_1000_612c	Code1	58	2	_output _write	_amsg_exit lib_crt_1000_6194		
+1000:6166	FUN_1000_6166	Code1	45	1	FUN_1000_2cec	_amsg_exit lib_shi_1000_99d4		
+1000:6194	lib_crt_1000_6194	Code1	16	4	FUN_1000_48a6 _dos_getvect lib_crt_1000_612c lib_dos_1000_6a18			
+1000:61a4	lib_crt_1000_61a4	Code1	75	1	_flsbuf	lib_shi_1000_99d4		
+1000:61f0	lib_crt_1000_61f0	Code1	91	2	lib_crt_1000_62e0 ostream_osfx	lib_crt_1000_624c lib_crt_1000_62e0 lib_crt_1000_7130		
+1000:624c	lib_crt_1000_624c	Code1	127	2	lib_crt_1000_61f0 lib_crt_1000_7e62	_write		
+1000:62cc	lib_crt_1000_62cc	Code1	19	1	lib_crt_1000_6f00	lib_crt_1000_62e0		
+1000:62e0	lib_crt_1000_62e0	Code1	106	2	lib_crt_1000_61f0 lib_crt_1000_62cc	lib_crt_1000_61f0		
+1000:634c	lib_dos_1000_634c	Code1	24	1	filebuf_open			
+1000:6364	FUN_1000_6364	Code1	703	0		__dosretax lib_crt_1000_6623	DOS3CALL	
+1000:6623	lib_crt_1000_6623	Code1	17	1	FUN_1000_6364			
+1000:6634	lib_crt_1000_6634	Code1	20	1	_write			
+1000:6648	lib_crt_1000_6648	Code1	170	3	lib_crt_1000_41a4 lib_crt_1000_4370 lib_crt_1000_4508	lib_crt_1000_6bc6		
+1000:66f6	lib_crt_1000_66f6	Code1	127	1	lib_crt_1000_608e			
+1000:6776	lib_crt_1000_6776	Code1	28	1	lib_crt_1000_398a	lib_crt_1000_6792		
+1000:6792	lib_crt_1000_6792	Code1	331	1	lib_crt_1000_6776	__aFlmul lib_crt_1000_3848 lib_crt_1000_706a lib_crt_1000_7094		
+1000:68e0	lib_crt_1000_68e0	Code1	209	1	lib_crt_1000_398a	lib_crt_1000_71a0		
+1000:69b4	lib_crt_1000_69b4	Code1	94	1	lib_crt_1000_4b10			
+1000:6a18	lib_dos_1000_6a18	Code1	77	0		crt_FatalThunk lib_crt_1000_6194	DOS3CALL	
+1000:6a66	lib_crt_1000_6a66	Code1	29	1	lib_crt_1000_3b5e	lib_crt_1000_6a84		
+1000:6a84	lib_crt_1000_6a84	Code1	293	2	lib_crt_1000_3b5e lib_crt_1000_6a66	_fstrlen _getdrive lib_crt_1000_702e lib_dos_1000_390c lib_shi_1000_99d4		
+1000:6bac	lib_crt_1000_6bac	Code1	25	1	lib_crt_1000_4656			
+1000:6bc6	lib_crt_1000_6bc6	Code1	60	2	lib_crt_1000_41a4 lib_crt_1000_6648			
+1000:6c02	lib_crt_1000_6c02	Code1	72	1	lib_crt_1000_4370			
+1000:6c4a	lib_crt_1000_6c4a	Code1	202	1	lib_crt_1000_4656	__aFahdiff		
+1000:6d14	lib_fp_1000_6d14	Code1	66	2	FUN_1000_4700 lib_fp_1000_46ba			
+1000:6d56	lib_fp_1000_6d56	Code1	99	2	crt_math_2arg_entry lib_fp_1000_468a			
+1000:6e14	lib_fp_1000_6e14	Code1	104	1	lib_crt_1000_4842	lib_crt_1000_73d4		
+1000:6e7c	lib_crt_1000_6e7c	Code1	85	3	lib_crt_1000_41a4 lib_crt_1000_4370 lib_crt_1000_4508	lib_fp_1000_728e		
+1000:6ed2	FUN_1000_6ed2	Code1	19	0				
+1000:6eec	lib_crt_1000_6eec	Code1	19	0				
+1000:6f00	lib_crt_1000_6f00	Code1	22	0		lib_crt_1000_62cc lib_crt_1000_7678		
+1000:702e	lib_crt_1000_702e	Code1	60	2	lib_crt_1000_6a84 lib_crt_1000_7e62			
+1000:706a	lib_crt_1000_706a	Code1	42	1	lib_crt_1000_6792			
+1000:7094	lib_crt_1000_7094	Code1	154	1	lib_crt_1000_6792	_fstrlen lib_crt_1000_763c		
+1000:7130	lib_crt_1000_7130	Code1	111	1	lib_crt_1000_61f0	lib_dos_1000_76b8		
+1000:71a0	lib_crt_1000_71a0	Code1	160	1	lib_crt_1000_68e0			
+1000:728e	lib_fp_1000_728e	Code1	383	1	lib_crt_1000_6e7c	lib_fp_1000_7858		
+1000:73d4	lib_crt_1000_73d4	Code1	616	1	lib_fp_1000_6e14	lib_crt_1000_7da8 lib_fp_1000_7b4e		
+1000:763c	lib_crt_1000_763c	Code1	59	1	lib_crt_1000_7094			
+1000:7678	lib_crt_1000_7678	Code1	61	1	lib_crt_1000_6f00	lib_crt_1000_7e62		
+1000:76b8	lib_dos_1000_76b8	Code1	36	1	lib_crt_1000_7130	lib_crt_1000_2e73	DOS3CALL	
+1000:7858	lib_fp_1000_7858	Code1	61	1	lib_fp_1000_728e			
+1000:7b4e	lib_fp_1000_7b4e	Code1	145	1	lib_crt_1000_73d4			
+1000:7da8	lib_crt_1000_7da8	Code1	174	1	lib_crt_1000_73d4	lib_crt_1000_7e56		
+1000:7e56	lib_crt_1000_7e56	Code1	11	1	lib_crt_1000_7da8			
+1000:7e62	lib_crt_1000_7e62	Code1	254	1	lib_crt_1000_7678	_close _unlink crt_FatalThunk lib_crt_1000_624c lib_crt_1000_702e lib_crt_1000_7f64 lib_crt_1000_7f9c lib_crt_1000_7ff0		
+1000:7f64	lib_crt_1000_7f64	Code1	55	1	lib_crt_1000_7e62	lib_shi_1000_9a04		
+1000:7f9c	lib_crt_1000_7f9c	Code1	84	1	lib_crt_1000_7e62			
+1000:7ff0	lib_crt_1000_7ff0	Code1	28	4	?MAINWNDPROC@@ZCJIIIJ@Z ?PATHDLG@@ZCHIIGJ@Z lib_crt_1000_7e62 vet_Step			
+1000:800c	lib_crt_1000_800c	Code1	99	1	lib_crt_1000_8070			
+1000:8070	lib_crt_1000_8070	Code1	10	2	FUN_1008_8604 game_ParseResultsTable	lib_crt_1000_800c		
+1000:807a	lib_crt_1000_807a	Code1	28	3	FUN_1010_a7ee dat_OpenGroup dat_ReadFile	_lseek		
+1000:8096	lib_crt_1000_8096	Code1	36	1	app_LoadSettings			
+1000:80ba	lib_ios_1000_80ba	Code1	43	0		ios_dtor operator_delete		
+1000:80e6	lib_crt_1000_80e6	Code1	43	0		filebuf_dtor operator_delete		
+1000:8112	lib_ios_1000_8112	Code1	65	0		ifstream_vbase_dtor ios_dtor operator_delete		
+1000:8154	lib_ios_1000_8154	Code1	65	0		ios_dtor ofstream_vbase_dtor operator_delete		
+1000:8196	lib_crt_1000_8196	Code1	43	0		lib_ios_1000_49dc operator_delete		
+1000:81c2	lib_ios_1000_81c2	Code1	65	0		ios_dtor istream_dtor operator_delete		
+1000:8204	FUN_1000_8204	Code1	65	0		ios_dtor lib_ios_1000_5652 operator_delete		
+1000:8246	lib_ios_1000_8246	Code1	65	0		ios_dtor operator_delete ostream_dtor		
+1000:8288	FUN_1000_8288	Code1	65	0		ios_dtor lib_ios_1000_5ae2 operator_delete		
+1000:82e2	lib_crt_1000_82e2	Code1	144	1	operator_new	lib_shi_1000_8d9e		
+1000:8376	operator_new	Code1	46	46	FUN_1010_b598 app_InitInstance app_LoadSettings app_ParseSettingsStream assetmgr_LoadAsset72c2 assetmgr_LoadFile cd_CheckDrive code_AppendByte code_AppendWord code_Assign code_ReadFromStream code_SetBytes code_ctor_size filebuf_open ios_xalloc lib_ios_1000_2060 lib_ios_1000_20ee lib_ios_1000_21bc lib_ios_1000_224e lib_ios_1000_24ca lib_ios_1000_2558 lib_ios_1000_2626 lib_ios_1000_26b8 lib_ios_1000_4c5c lib_ios_1000_5e4e list_AddTail list_Find list_InsertAfter list_InsertBefore str_AppendCStr str_Assign str_AssignCStr str_Concat str_ReadFromStream str_ctor take_Player_ctor vep_Compile vep_CompileNode vep_ParseNodeHeader vet_BuildRuntime vet_EnsureArray vet_LoadGame vet_ReadCompiled vetnode_copy_ctor vetnode_ctor vetnode_ctor_size	lib_crt_1000_82e2 shi_InitDefaultPool		
+1000:83a4	operator_delete	Code1	25	52	Asset72c2_DeletingDtor Code_DeletingDtor FUN_1000_8204 FUN_1000_8288 FUN_1008_c3fc FUN_1010_2674 FUN_1010_6c5e FUN_1010_b598 FUN_1010_b87e FUN_1018_7a26 FUN_1018_7ade Game_DeletingDtor Object_DeletingDtor TakePlayer_DeletingDtor TakePlayer_dtor VetVM_DeletingDtor app_Shutdown code_AppendByte code_AppendWord code_Assign code_ReadFromStream code_SetBytes code_ctor_size code_dtor dat_FreeBuffers ios_xalloc lib_crt_1000_80e6 lib_crt_1000_8196 lib_ios_1000_49dc lib_ios_1000_80ba lib_ios_1000_8112 lib_ios_1000_8154 lib_ios_1000_81c2 lib_ios_1000_8246 list_RemoveNode str_AppendCStr str_Assign str_AssignCStr str_Concat str_ReadFromStream str_ctor streambuf_setb vep_FreeCompilerState vet_EnsureArray vet_FreeNodes vet_LoadGame vet_LoadState vet_ReadCompiled vetnode_copy_ctor vetnode_ctor vetnode_ctor_size vetnode_dtor	shi_free		
+1000:83be	FUN_1000_83be	Code1	36	0				
+1000:83e2	lib_shi_1000_83e2	Code1	60	0		lib_crt_1000_841e shi_InvokeErrorHandler		
+1000:841e	lib_crt_1000_841e	Code1	184	2	lib_shi_1000_83e2 lib_shi_1000_89ae	lib_crt_1000_88dc		
+1000:84d8	lib_shi_1000_84d8	Code1	161	1	lib_shi_1000_9b1a	shi_AllocPage shi_InvokeErrorHandler		
+1000:857c	lib_shi_1000_857c	Code1	339	1	lib_crt_1000_86d4	__aFuldiv _fmsize lib_crt_1000_98bc shi_InvokeErrorHandler		
+1000:86d4	lib_crt_1000_86d4	Code1	96	1	shi_AllocPage	lib_shi_1000_857c		
+1000:8734	lib_crt_1000_8734	Code1	94	2	lib_crt_1000_88dc shi_AllocPage			
+1000:8792	shi_AllocPage	Code1	327	4	lib_shi_1000_84d8 lib_shi_1000_89ae lib_shi_1000_8bf4 lib_shi_1000_8e76	_fmsize lib_crt_1000_86d4 lib_crt_1000_8734 lib_crt_1000_8980 lib_crt_1000_8b7a lib_crt_1000_8d20 lib_shi_1000_96e2 shi_InvokeErrorHandler		
+1000:88dc	lib_crt_1000_88dc	Code1	163	1	lib_crt_1000_841e	_fmsize lib_crt_1000_8734 lib_crt_1000_9798		
+1000:8980	lib_crt_1000_8980	Code1	45	1	shi_AllocPage			
+1000:89ae	lib_shi_1000_89ae	Code1	177	2	lib_shi_1000_8d9e lib_shi_1000_8e76	lib_crt_1000_841e shi_AllocPage shi_InvokeErrorHandler		
+1000:8a68	lib_shi_1000_8a68	Code1	274	1	lib_shi_1000_930e	_fmsize lib_crt_1000_98bc lib_shi_1000_97d2 shi_InvokeErrorHandler		
+1000:8b7a	lib_crt_1000_8b7a	Code1	42	1	shi_AllocPage	lib_crt_1000_8ba4		
+1000:8ba4	lib_crt_1000_8ba4	Code1	79	1	lib_crt_1000_8b7a			
+1000:8bf4	lib_shi_1000_8bf4	Code1	254	1	lib_shi_1000_8d9e	shi_AllocPage shi_InvokeErrorHandler		
+1000:8d20	lib_crt_1000_8d20	Code1	125	1	shi_AllocPage			
+1000:8d9e	lib_shi_1000_8d9e	Code1	211	5	lib_crt_1000_82e2 lib_shi_1000_922a lib_shi_1000_99d4 lib_shi_1000_9a1e lib_shi_1000_9a4e	lib_shi_1000_89ae lib_shi_1000_8bf4 lib_shi_1000_8e76 shi_InvokeErrorHandler		
+1000:8e76	lib_shi_1000_8e76	Code1	272	1	lib_shi_1000_8d9e	lib_crt_1000_8f88 lib_shi_1000_89ae shi_AllocPage		
+1000:8f88	lib_crt_1000_8f88	Code1	404	1	lib_shi_1000_8e76			
+1000:911c	shi_free	Code1	66	4	lib_shi_1000_922a lib_shi_1000_9a04 lib_shi_1000_9ae4 operator_delete	shi_InvokeErrorHandler		
+1000:922a	lib_shi_1000_922a	Code1	226	1	lib_crt_1000_9aa0	lib_shi_1000_8d9e lib_shi_1000_930e shi_InvokeErrorHandler shi_free		
+1000:930e	lib_shi_1000_930e	Code1	415	1	lib_shi_1000_922a	lib_crt_1000_94b2 lib_shi_1000_8a68 lib_shi_1000_95da shi_InvokeErrorHandler		
+1000:94b2	lib_crt_1000_94b2	Code1	295	1	lib_shi_1000_930e			
+1000:95da	lib_shi_1000_95da	Code1	148	1	lib_shi_1000_930e	_fmsize shi_InvokeErrorHandler		
+1000:9672	shi_InitDefaultPool	Code1	111	4	lib_shi_1000_99d4 lib_shi_1000_9a1e lib_shi_1000_9a4e operator_new	lib_crt_1000_9afe lib_crt_1000_a330 lib_crt_1000_a334 lib_shi_1000_9c6c lib_shi_1000_9d16		
+1000:96e2	lib_shi_1000_96e2	Code1	181	2	lib_shi_1000_9b1a shi_AllocPage	lib_crt_1000_9998 lib_shi_1000_9922	GLOBALALLOC GLOBALLOCK GLOBALPAGELOCK	
+1000:9798	lib_crt_1000_9798	Code1	57	2	lib_crt_1000_88dc lib_crt_1000_9db2		GLOBALFREE GLOBALHANDLE	
+1000:97d2	lib_shi_1000_97d2	Code1	232	2	lib_crt_1000_98bc lib_shi_1000_8a68		GLOBALHANDLE GLOBALLOCK GLOBALPAGELOCK GLOBALPAGEUNLOCK GLOBALREALLOC	
+1000:98bc	lib_crt_1000_98bc	Code1	64	2	lib_shi_1000_857c lib_shi_1000_8a68	lib_shi_1000_97d2		
+1000:98fc	_fmsize	Code1	37	6	lib_crt_1000_88dc lib_shi_1000_857c lib_shi_1000_8a68 lib_shi_1000_95da lib_shi_1000_9b1a shi_AllocPage		GLOBALHANDLE GLOBALSIZE	
+1000:9922	lib_shi_1000_9922	Code1	116	1	lib_shi_1000_96e2		GLOBALDOSALLOC	
+1000:9998	lib_crt_1000_9998	Code1	60	1	lib_shi_1000_96e2		GLOBALDOSFREE	
+1000:99d4	lib_shi_1000_99d4	Code1	48	4	FUN_1000_6166 lib_crt_1000_3b5e lib_crt_1000_61a4 lib_crt_1000_6a84	lib_shi_1000_8d9e shi_InitDefaultPool		
+1000:9a04	lib_shi_1000_9a04	Code1	25	2	lib_crt_1000_3b5e lib_crt_1000_7f64	shi_free		
+1000:9a1e	lib_shi_1000_9a1e	Code1	48	1	lib_crt_1000_9aa0	lib_shi_1000_8d9e shi_InitDefaultPool		
+1000:9a4e	lib_shi_1000_9a4e	Code1	81	0		lib_shi_1000_8d9e shi_InitDefaultPool		
+1000:9aa0	lib_crt_1000_9aa0	Code1	66	0		lib_shi_1000_922a lib_shi_1000_9a1e lib_shi_1000_9ae4		
+1000:9ae4	lib_shi_1000_9ae4	Code1	25	1	lib_crt_1000_9aa0	shi_free		
+1000:9afe	lib_crt_1000_9afe	Code1	28	1	shi_InitDefaultPool	lib_shi_1000_9b1a		
+1000:9b1a	lib_shi_1000_9b1a	Code1	338	1	lib_crt_1000_9afe	__aFlmul _fmsize lib_crt_1000_9db2 lib_shi_1000_84d8 lib_shi_1000_96e2 lib_shi_1000_9d16 shi_InvokeErrorHandler		
+1000:9c6c	lib_shi_1000_9c6c	Code1	91	1	shi_InitDefaultPool	lib_crt_1000_9cc8 shi_InvokeErrorHandler		
+1000:9cc8	lib_crt_1000_9cc8	Code1	76	1	lib_shi_1000_9c6c			
+1000:9d16	lib_shi_1000_9d16	Code1	104	2	lib_shi_1000_9b1a shi_InitDefaultPool	shi_InvokeErrorHandler		
+1000:9d80	FUN_1000_9d80	Code1	50	0		lib_crt_1000_9db2 shi_InvokeErrorHandler		
+1000:9db2	lib_crt_1000_9db2	Code1	189	2	FUN_1000_9d80 lib_shi_1000_9b1a	lib_crt_1000_9798 lib_crt_1000_a28e		
+1000:a01c	lib_crt_1000_a01c	Code1	100	2	FUN_1000_a3bc lib_crt_1000_a3a0			
+1000:a083	shi_InvokeErrorHandler	Code1	14	16	FUN_1000_9d80 lib_shi_1000_83e2 lib_shi_1000_84d8 lib_shi_1000_857c lib_shi_1000_89ae lib_shi_1000_8a68 lib_shi_1000_8bf4 lib_shi_1000_8d9e lib_shi_1000_922a lib_shi_1000_930e lib_shi_1000_95da lib_shi_1000_9b1a lib_shi_1000_9c6c lib_shi_1000_9d16 shi_AllocPage shi_free	lib_crt_1000_a0a4		
+1000:a0a4	lib_crt_1000_a0a4	Code1	161	1	shi_InvokeErrorHandler	lib_crt_1000_a148 lib_crt_1000_a186 lib_crt_1000_a19c lib_crt_1000_a3a0		
+1000:a148	lib_crt_1000_a148	Code1	61	1	lib_crt_1000_a0a4	lib_crt_1000_a336		
+1000:a186	lib_crt_1000_a186	Code1	22	1	lib_crt_1000_a0a4			
+1000:a19c	lib_crt_1000_a19c	Code1	82	1	lib_crt_1000_a0a4	lib_crt_1000_a1f0 lib_crt_1000_a336		
+1000:a1f0	lib_crt_1000_a1f0	Code1	24	1	lib_crt_1000_a19c			
+1000:a258	FUN_1000_a258	Code1	53	0		FUN_1000_a3bc		
+1000:a28e	lib_crt_1000_a28e	Code1	160	1	lib_crt_1000_9db2			
+1000:a330	lib_crt_1000_a330	Code1	4	1	shi_InitDefaultPool			
+1000:a334	lib_crt_1000_a334	Code1	1	1	shi_InitDefaultPool			
+1000:a336	lib_crt_1000_a336	Code1	103	2	lib_crt_1000_a148 lib_crt_1000_a19c	crt_abort	MESSAGEBEEP MESSAGEBOX	
+1000:a3a0	lib_crt_1000_a3a0	Code1	27	1	lib_crt_1000_a0a4	lib_crt_1000_a01c		
+1000:a3bc	FUN_1000_a3bc	Code1	110	1	FUN_1000_a258	FUN_1000_a4aa lib_crt_1000_a01c		
+1000:a42c	lib_crt_1000_a42c	Code1	124	1	FUN_1000_a4aa			
+1000:a4aa	FUN_1000_a4aa	Code1	37	1	FUN_1000_a3bc	lib_crt_1000_a42c		
+1008:0000	app_CheckMemory	Code2	38	1	lib_crt_1000_2934		MEMMANINFO	
+1008:0328	?MENUPROC@@ZCJIIIJ@Z	Code2	282	0			DEFWINDOWPROC FILLRECT GETCURSORPOS GETDC GETSTOCKOBJECT GETWINDOWRECT POSTMESSAGE RELEASEDC SETACTIVEWINDOW SETFOCUS SHOWWINDOW UPDATEWINDOW	
+1008:0446	?MAINWNDPROC@@ZCJIIIJ@Z	Code2	4804	0		_chdir _chdrive app_InitInstance app_LoadString app_LocateGameFiles app_RunDialog game_Pause ifstream_vbase_dtor ios_dtor lib_crt_1000_08ce lib_crt_1000_7ff0 lib_ios_1000_2060 lib_ios_1000_23fe lib_ios_1000_2476 lib_ios_1000_24ca lib_ios_1000_2868 lib_ios_1000_28e0 ofstream_vbase_dtor stage_ClearFlag506 timer_Resume vet_LoadState vet_Restart vet_SaveGame	CHECKMENUITEM DEFWINDOWPROC DELETEOBJECT DESTROYWINDOW DIALOGBOX GETDC GETOPENFILENAME GETSAVEFILENAME INVALIDATERECT KILLTIMER LOADCURSOR MESSAGEBOX POSTMESSAGE POSTQUITMESSAGE REALIZEPALETTE RELEASEDC SELECTPALETTE SETCURSOR SETFOCUS SHOWWINDOW UPDATEWINDOW WRITEPRIVATEPROFILESTRING	
+1008:173a	?ABOUT@@ZCHIIGJ@Z	Code2	87	0			ENDDIALOG GETDLGITEM SETFOCUS SETWINDOWTEXT	
+1008:1794	?STARTUP@@ZCHIIGJ@Z	Code2	144	0			CREATECOMPATIBLEDC DELETEDC FILLRECT GETCLIENTRECT GETDC GETSTOCKOBJECT REALIZEPALETTE RELEASEDC SELECTPALETTE	
+1008:1826	app_LoadPaletteResource	Code2	502	1	app_InitInstance		CREATEPALETTE FINDRESOURCE FREERESOURCE GLOBALUNLOCK LOADRESOURCE LOCALALLOC LOCALFREE LOCALLOCK LOCALUNLOCK LOCKRESOURCE MESSAGEBOX	
+1008:1a20	app_InitInstance	Code2	1022	1	?MAINWNDPROC@@ZCJIIIJ@Z	app_LoadPaletteResource app_LoadSettings lib_crt_1000_3848 operator_new ui_UpdateCursorAndControls	CHECKMENUITEM CREATEDIALOG CREATEWINDOW FILLRECT GETDC GETMENU GETPRIVATEPROFILESTRING GETSTOCKOBJECT GETSYSTEMMETRICS INVALIDATERECT KILLTIMER LOADCURSOR MESSAGEBOX POSTMESSAGE REALIZEPALETTE REGISTERCLASS RELEASEDC SELECTPALETTE SETRECT SETTIMER UPDATEWINDOW	
+1008:1e22	app_LocateGameFiles	Code2	661	1	?MAINWNDPROC@@ZCJIIIJ@Z	_stat app_LoadString app_RestartGame dat_OpenByName dlg_SetPath08c game_ReloadVep	DESTROYWINDOW GETDRIVETYPE MESSAGEBOX	"ZZY.DIR" "ZZY.VEP" "ZZYCD1.DAT"
+1008:20ba	?PATHDLG@@ZCHIIGJ@Z	Code2	3250	0		_chdir _chdrive _fstrrchr app_RestartGame dlg_SetPath110 dlg_SetPath194 dlg_SetPath218 dlg_SetPath29c dlg_SetPath320 dlg_SetPathB dlg_SetPathC game_ReloadVep lib_crt_1000_0900 lib_crt_1000_3848 lib_crt_1000_7ff0 take_JumpToTake	CHECKDLGBUTTON ENABLEWINDOW ENDDIALOG GETDLGITEM GETOPENFILENAME GETPRIVATEPROFILESTRING ISDLGBUTTONCHECKED MESSAGEBOX SETWINDOWTEXT WRITEPRIVATEPROFILESTRING _LCLOSE _LOPEN	
+1008:2d72	?JUMPDLG@@ZCHIIGJ@Z	Code2	165	0		game_Pause timer_Resume vet_JumpToNode vetnode_AppendName	ENDDIALOG GETDLGITEMTEXT	
+1008:2e1a	?GOBDLG@@ZCHIIGJ@Z	Code2	1468	0		_fstrrchr app_RestartGame dat_OpenByName dlg_SetPath08c dlg_SetPath110 dlg_SetPath194 dlg_SetPath218 dlg_SetPath29c dlg_SetPath320 dlg_SetPathB dlg_SetPathC dlg_SetPathD game_ReloadVep	ENDDIALOG GETDLGITEM GETOPENFILENAME GETPRIVATEPROFILESTRING MESSAGEBOX SETWINDOWTEXT WRITEPRIVATEPROFILESTRING _LCLOSE _LOPEN	
+1008:33da	?VARDLG@@ZCHIIGJ@Z	Code2	187	0		game_Pause lib_crt_1000_3848 timer_Resume vet_FindVariable	ENDDIALOG GETDLGITEMTEXT	
+1008:3498	app_RunDialog	Code2	363	1	?MAINWNDPROC@@ZCJIIIJ@Z	tolower	DIALOGBOX	
+1008:3ce0	stage_Init	Code2	1916	1	app_LoadSettings	stage_ApplyFadeToPalette stage_BuildRemapTables stage_CopyPalette stage_PaletteChanged stage_ResetPaletteWork take_SetView	COPYRECT CREATERECTRGN GETDC GETDEVICECAPS GLOBALALLOC GLOBALLOCK Ordinal_102 Ordinal_104 Ordinal_106 Ordinal_111 Ordinal_112 SETPALETTEENTRIES SETRECT SETRECTEMPTY	
+1008:445e	stage_Shutdown	Code2	295	1	app_Shutdown		DELETEOBJECT GLOBALFREE GLOBALUNLOCK Ordinal_103 Ordinal_105 Ordinal_110 RELEASEDC	
+1008:4586	take_ClearScene	Code2	226	2	app_RestartGame take_ExecuteStatement	asset_Release take_SetBackgroundAsset take_SetSlotPack take_SetView		
+1008:4668	stage_SetPaletteRangeTarget	Code2	277	1	stage_UpdateEffects			
+1008:4780	stage_SetPaletteRangeNow	Code2	431	1	stage_UpdateEffects			
+1008:4932	take_Wait	Code2	59	2	FUN_1010_b928 take_ExecuteStatement			
+1008:496e	take_Fade	Code2	106	1	take_ExecuteStatement			
+1008:49da	take_SetBackground	Code2	176	1	take_ExecuteStatement	asset_Release take_SetBackgroundAsset		
+1008:4a8a	take_ResetScene	Code2	272	2	ExecuteNextVepCmnd take_ResetScene	asset_Release take_ResetScene take_SetBackgroundAsset take_SetSlotPack take_SetView		
+1008:4b9c	take_SetBackgroundAsset	Code2	199	5	FUN_1008_b9c0 game_SetControlState take_ClearScene take_ResetScene take_SetBackground	asset_Release		
+1008:4c64	take_SetView	Code2	268	5	stage_Init take_ClearScene take_ExecuteStatement take_ResetScene take_SetDefaultView			
+1008:4d70	take_SetDefaultView	Code2	61	1	take_SetMusicMode	take_SetView		
+1008:4dae	take_SetSlotPack	Code2	199	3	take_ClearScene take_ExecuteStatement take_ResetScene	asset_Release		
+1008:4e76	take_SetSpritePosition	Code2	75	1	take_ExecuteStatement			
+1008:4ec2	take_SetSpritePath	Code2	416	1	take_ExecuteStatement			
+1008:5064	stage_SetSlotParamA	Code2	87	3	FUN_1008_b9c0 game_SetControlState ui_MoveCursorSprite			
+1008:50bc	stage_SetSlotParamB	Code2	66	2	FUN_1008_b9c0 game_SetControlState			
+1008:50fe	stage_SetSlotSequence	Code2	77	1	take_ExecuteStatement			
+1008:514c	stage_SetSlotParamC	Code2	149	1	game_SetControlState			
+1008:51e2	stage_SetSlotParamD	Code2	109	1	game_SetControlState			
+1008:5250	stage_SetSlotParamE	Code2	165	1	game_HitTestControl			
+1008:52f6	stage_PaintBlank	Code2	414	1	FUN_1008_7978		FILLRECT GETSTOCKOBJECT Ordinal_106 Ordinal_112 SETRECT	
+1008:5494	stage_ClearFlag506	Code2	20	3	?MAINWNDPROC@@ZCJIIIJ@Z FUN_1008_6ca2 FUN_1008_7ea6			
+1008:54a8	stage_SetRunning	Code2	27	3	app_Shutdown game_Pause timer_Resume			
+1008:54c4	take_SetAnimRunning	Code2	54	3	ExecuteNextVepCmnd app_RestartGame take_ExecuteStatement			
+1008:54fc	FUN_1008_54fc	Code2	262	1	FUN_1008_5bfc	anim_TickSlot stage_CollectOverlaps stage_DrawSprite stage_PresentToWindow stage_SortDrawOrder	COPYRECT SETRECTEMPTY SETRECTRGN UNIONRECT	
+1008:5602	engine_FrameUpdate	Code2	330	3	FUN_1008_5bfc FUN_1008_7bae app_RestartGame	anim_TickAllSlots stage_BuildClipRegion stage_CollectOverlaps stage_ComputeDirtyRects stage_CopyRectToScreen stage_DrawSlot stage_DrawSprite stage_PresentToWindow stage_SortDrawOrder stage_UpdateEffects stage_UpdateWaitOrFade	ISRECTEMPTY	
+1008:574e	app_LoadSettings	Code2	683	1	app_InitInstance	app_ParseSettingsStream cd_CheckDrive lib_crt_1000_8096 operator_new ref_ctor stage_Init take_Player_ctor take_SetChannelFlag vet_VM_ctor wave_Init	GETPRIVATEPROFILESTRING	
+1008:59fc	app_Shutdown	Code2	466	1	Game_DeletingDtor	app_CloseLogStream dat_FreeBuffers operator_delete ref_Clear stage_SetRunning stage_Shutdown wave_Pause wave_Shutdown		
+1008:5bce	app_LoadString	Code2	45	5	?MAINWNDPROC@@ZCJIIIJ@Z app_LocateGameFiles dat_FindDisc dat_Open dat_OpenGroup		LOADSTRING	
+1008:5bfc	FUN_1008_5bfc	Code2	430	0		FUN_1008_54fc FUN_1010_688e FUN_1010_924a FUN_1010_a7ee engine_FrameUpdate game_ProcessStep timer_Update vet_Step	TIMEGETTIME	
+1008:5dac	timer_Resume	Code2	104	8	?JUMPDLG@@ZCHIIGJ@Z ?MAINWNDPROC@@ZCJIIIJ@Z ?VARDLG@@ZCHIIGJ@Z FUN_1008_6e14 FUN_1008_75a2 FUN_1008_76f0 FUN_1008_7bae game_AskExit	stage_SetRunning wave_PlayBuffer	TIMEGETTIME	
+1008:5e14	game_Pause	Code2	81	8	?JUMPDLG@@ZCHIIGJ@Z ?MAINWNDPROC@@ZCJIIIJ@Z ?VARDLG@@ZCHIIGJ@Z FUN_1008_76f0 FUN_1008_7bae FUN_1008_c2d6 game_AskExit game_FatalMessage	stage_SetRunning wave_Pause		
+1008:5e66	timer_Update	Code2	278	5	FUN_1008_5bfc FUN_1010_1eac app_RestartGame dat_ReadFile take_JumpToTake	__aFldiv	TIMEGETTIME	
+1008:5f7c	Game_DeletingDtor	Code2	44	0		app_Shutdown operator_delete		
+1008:5fce	ui_UpdateCursorAndControls	Code2	3283	1	app_InitInstance	lib_crt_1000_3848 ui_HandleControlPanel ui_SetCursor	GETCURSORPOS GETPRIVATEPROFILESTRING LOADCURSOR SETRECT SETRECTEMPTY	
+1008:6ca2	FUN_1008_6ca2	Code2	368	1	FUN_1008_c3fc	FUN_1008_7fe2 FUN_1008_b9c0 stage_ClearFlag506 vet_SetBusyFlags wave_PlayBuffer	DESTROYWINDOW GLOBALFREE MCISENDSTRING	
+1008:6e14	FUN_1008_6e14	Code2	229	0		timer_Resume	GLOBALFREE GLOBALUNLOCK	
+1008:6efa	FUN_1008_6efa	Code2	131	0				
+1008:6f7e	FUN_1008_6f7e	Code2	42	0				
+1008:6fa8	game_ParseResultsTable	Code2	485	0		lib_crt_1000_8070		
+1008:718e	FUN_1008_718e	Code2	257	0			WRITEPRIVATEPROFILESTRING _WSPRINTF	
+1008:7290	FUN_1008_7290	Code2	163	0		ostream_write		
+1008:7334	FUN_1008_7334	Code2	203	0		istream_read		
+1008:7408	FUN_1008_7408	Code2	403	0		FUN_1000_0766 FUN_1018_e554 rand vepfn_NextCompetitionHelper		
+1008:75a2	FUN_1008_75a2	Code2	250	0		timer_Resume	POSTMESSAGE	
+1008:769e	game_ResetCursorFlag	Code2	24	0				
+1008:76b6	game_TryIdle	Code2	53	0				
+1008:76f0	FUN_1008_76f0	Code2	239	0		game_Pause timer_Resume vet_JumpToNode vetnode_AppendName vetnode_GetName		
+1008:77e4	FUN_1008_77e4	Code2	44	0			REALIZEPALETTE	
+1008:7814	?EXITDLG@@ZCHIIGJ@Z	Code2	117	0			ENDDIALOG GETDLGITEM SETWINDOWTEXT	
+1008:788e	game_FatalMessage	Code2	78	0		game_Pause	MESSAGEBEEP MESSAGEBOX POSTMESSAGE	
+1008:78dc	game_AskExit	Code2	135	0		game_Pause timer_Resume	DIALOGBOX MESSAGEBEEP POSTMESSAGE	
+1008:7964	game_Nop	Code2	15	0				
+1008:7978	FUN_1008_7978	Code2	220	0		stage_PaintBlank	BEGINPAINT ENDPAINT FILLRECT GETDC GETSTOCKOBJECT RELEASEDC SETRECT	
+1008:7a60	ui_SetCursor	Code2	224	1	ui_UpdateCursorAndControls		SETCURSOR	
+1008:7b42	FUN_1008_7b42	Code2	108	0		vet_SetBusyFlags wave_PlayBuffer	MCISENDSTRING	
+1008:7bae	FUN_1008_7bae	Code2	757	0		engine_FrameUpdate game_Pause timer_Resume vet_SetBusyFlags wave_Pause wave_PlayBuffer	MCIGETERRORSTRING MCISENDSTRING MESSAGEBOX SETRECT _WSPRINTF	
+1008:7ea6	FUN_1008_7ea6	Code2	164	0		stage_ClearFlag506 vet_SetBusyFlags wave_PlayBuffer	MCISENDSTRING	
+1008:7f4a	FUN_1008_7f4a	Code2	84	0		wave_Pause	MCISENDSTRING	
+1008:7f9e	FUN_1008_7f9e	Code2	67	0			MCISENDSTRING	
+1008:7fe2	FUN_1008_7fe2	Code2	1086	1	FUN_1008_6ca2	vet_RandomPickB		"LANSE"
+1008:8448	game_RefreshHud	Code2	342	0		vet_RandomPickA vet_RandomPickB		
+1008:85a0	game_ResetControlStates	Code2	99	0				
+1008:8604	FUN_1008_8604	Code2	1445	0		lib_crt_1000_8070 sprintf vet_RandomPickA vet_RandomPickB		"LAST TURN"
+1008:8bb0	FUN_1008_8bb0	Code2	643	0		vepfn_MedalHelper		
+1008:8e34	FUN_1008_8e34	Code2	1295	0		FUN_1010_3152 _fstricmp lib_crt_1000_3848 sprintf	MCIGETERRORSTRING MCISENDSTRING MESSAGEBOX	"(unknown error)"
+1008:9358	game_SetPlayerName	Code2	76	0				
+1008:93a4	game_HitTestControl	Code2	249	0		stage_SetSlotParamE		
+1008:94a0	game_HandleInput	Code2	127	0				
+1008:9520	game_SelectChannel	Code2	58	0		take_IsChannelReady		
+1008:955a	game_SetControlMask	Code2	81	0				
+1008:95ac	FUN_1008_95ac	Code2	74	0				
+1008:95f6	game_ClearControlMask	Code2	29	0				
+1008:9614	FUN_1008_9614	Code2	247	0		vepfn_NextCompetitionHelper	SHOWWINDOW UPDATEWINDOW	
+1008:970c	FUN_1008_970c	Code2	115	0				
+1008:9780	FUN_1008_9780	Code2	55	0				
+1008:97b8	FUN_1008_97b8	Code2	49	0				
+1008:97ea	FUN_1008_97ea	Code2	97	0				
+1008:984c	FUN_1008_984c	Code2	97	0				
+1008:98ae	ui_HandleControlPanel	Code2	7622	1	ui_UpdateCursorAndControls			
+1008:b674	game_SetControlState	Code2	502	0		stage_SetSlotParamA stage_SetSlotParamB stage_SetSlotParamC stage_SetSlotParamD take_SetBackgroundAsset		
+1008:b86c	res_Lock	Code2	140	0			FINDRESOURCE LOADRESOURCE LOCKRESOURCE	
+1008:b8f8	res_Unlock	Code2	71	0			FREERESOURCE GLOBALUNLOCK	
+1008:b940	FUN_1008_b940	Code2	55	0				
+1008:b978	FUN_1008_b978	Code2	71	0				
+1008:b9c0	FUN_1008_b9c0	Code2	232	1	FUN_1008_6ca2	stage_SetSlotParamA stage_SetSlotParamB take_SetBackgroundAsset		
+1008:baa8	ui_MoveCursorSprite	Code2	130	0		stage_SetSlotParamA		
+1008:bb2c	FUN_1008_bb2c	Code2	109	0			FINDRESOURCE LOADRESOURCE LOCKRESOURCE	
+1008:bb9a	FUN_1008_bb9a	Code2	67	0			FREERESOURCE GLOBALUNLOCK	
+1008:bbde	FUN_1008_bbde	Code2	37	0				
+1008:bc0a	FUN_1008_bc0a	Code2	176	0				
+1008:bcbc	FUN_1008_bcbc	Code2	192	0				
+1008:bd7e	FUN_1008_bd7e	Code2	198	0			CREATEPOLYGONRGN DELETEOBJECT PTINREGION	
+1008:be5a	?TEXTPROC@@ZCJIIIJ@Z	Code2	94	0			DEFWINDOWPROC SETACTIVEWINDOW SETFOCUS UPDATEWINDOW	
+1008:beb8	ui_CreateTextWindow	Code2	306	0			CREATEWINDOW GETSTOCKOBJECT GLOBALALLOC REGISTERCLASS UPDATEWINDOW	
+1008:bfec	FUN_1008_bfec	Code2	102	0			DESTROYWINDOW GLOBALFREE	
+1008:c052	ui_SetText	Code2	307	0			GLOBALLOCK GLOBALUNLOCK SETWINDOWTEXT UPDATEWINDOW	
+1008:c186	FUN_1008_c186	Code2	119	0			GLOBALLOCK GLOBALUNLOCK SETWINDOWTEXT	
+1008:c1fe	game_UpdateDebugTitle	Code2	215	0		vetnode_GetName vetnode_GetString1		
+1008:c2d6	FUN_1008_c2d6	Code2	292	0		FUN_1010_e8c6 _fstricmp game_Pause vetnode_GetName wave_Stop	POSTMESSAGE	
+1008:c3fc	FUN_1008_c3fc	Code2	44	0		FUN_1008_6ca2 operator_delete		
+1008:c9c8	app_ParseSettingsStream	Code2	438	1	app_LoadSettings	ini_ReadValueA ini_ReadValueB ini_ReadValueC ini_ReadValueD ini_ReadValueE lib_ios_1000_24ca operator_new		
+1008:cb80	app_CloseLogStream	Code2	88	1	app_Shutdown	ios_dtor ofstream_vbase_dtor		
+1008:cbd8	RegisterVepBuiltins	Code2	956	1	game_ReloadVep	vet_RegisterBuiltin		
+1008:cf94	take_OpenTakeFile	Code2	236	4	take_ExecuteStatement take_LoadTake take_ParseStatement take_ResetCounters	_fstricmp _fstrrchr	GETDC GETSYSTEMMETRICS GETTEXTEXTENT RELEASEDC SETBKCOLOR SETTEXTCOLOR TEXTOUT	
+1008:d080	take_SetChannelFlag	Code2	18	1	app_LoadSettings			
+1008:d092	take_GetChannelFlag	Code2	15	1	dat_LookupTake			
+1008:d0a2	game_ReloadVep	Code2	69	3	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z app_LocateGameFiles	RegisterVepBuiltins vet_LoadOrCompile vet_NewGame		
+1008:d0e8	take_TokenClass	Code2	105	1	take_ParseStatement			
+1008:d152	take_ReadByteArgs	Code2	173	10	LoadAudioCmnd LoadAviCmnd LoadCelCmnd LoadDropCmnd LoadFadeCmnd LoadGridCmnd LoadPathCmnd LoadSpotCmnd LoadStarCmnd LoadsfxCmnd			
+1008:d200	take_ReadString	Code2	90	1	take_ParseStatement			
+1008:d25a	take_ParseVepExpr	Code2	334	10	LoadAudioCmnd LoadAviCmnd LoadCelCmnd LoadDropCmnd LoadFadeCmnd LoadGridCmnd LoadPathCmnd LoadSpotCmnd LoadStarCmnd LoadsfxCmnd	lib_crt_1000_3848 take_CompileVepExpr	MESSAGEBOX	
+1008:d3aa	LoadAudioCmnd	Code2	1117	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1008:d80c	LoadsfxCmnd	Code2	967	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1008:dbd8	LoadDropCmnd	Code2	674	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1008:de80	LoadBackCmnd	Code2	481	1	take_ParseStatement	__aFahdiff	MESSAGEBOX	
+1008:e064	LoadShowCmnd	Code2	441	1	take_ParseStatement	__aFahdiff	MESSAGEBOX	
+1008:e220	LoadSpotCmnd	Code2	868	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1008:e588	LoadStarCmnd	Code2	572	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1008:e7c8	LoadFadeCmnd	Code2	673	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1008:ea6e	LoadAviCmnd	Code2	806	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1008:ed98	LoadPalCmnd	Code2	481	1	take_ParseStatement	__aFahdiff	MESSAGEBOX	
+1010:0000	LoadGridCmnd	Code3	703	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1010:02c2	LoadCelCmnd	Code3	758	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1010:05be	LoadPathCmnd	Code3	898	1	take_ParseStatement	__aFahdiff take_ParseVepExpr take_ReadByteArgs	MESSAGEBOX	
+1010:0944	take_ParseStatement	Code3	1214	5	game_ProcessStep take_ExecuteStatement take_IsSlotUsedLater take_ParseStatement take_PrefetchAssets	LoadAudioCmnd LoadAviCmnd LoadBackCmnd LoadCelCmnd LoadDropCmnd LoadFadeCmnd LoadGridCmnd LoadPalCmnd LoadPathCmnd LoadShowCmnd LoadSpotCmnd LoadStarCmnd LoadsfxCmnd take_OpenTakeFile take_ParseStatement take_ReadString take_TokenClass wave_GetState	MESSAGEBOX	
+1010:0e54	take_IsChannelReady	Code3	184	1	game_SelectChannel	sfx_Lookup wave_PlayStream		
+1010:0f0c	ExecuteNextVepCmnd	Code3	756	1	game_ProcessStep	assetmgr_Query audio_LoadTrack audio_SetChannelFile take_ResetScene take_SetAnimRunning vet_SetBusyFlags wave_PlayStream	MESSAGEBOX TIMEGETTIME	
+1010:1204	take_IsSlotUsedLater	Code3	139	1	take_ExecuteStatement	take_ParseStatement		
+1010:1290	take_SetMusicMode	Code3	84	2	FUN_1010_32e6 take_LoadTake	ref_SetFirst take_SetDefaultView		
+1010:12e4	take_ExecuteStatement	Code3	2112	1	game_ProcessStep	audio_GetChannelLimit audio_LoadTrack audio_SetChannelFile audio_StopChannel dat_Close ref_SetFirst sfx_Register sprintf stage_SetSlotSequence take_ClearScene take_Fade take_IsSlotUsedLater take_OpenTakeFile take_ParseStatement take_SetAnimRunning take_SetBackground take_SetSlotPack take_SetSpritePath take_SetSpritePosition take_SetView take_Wait vet_SetBusyFlags video_PlayAvi wave_PlayStream	MESSAGEBOX	
+1010:1b74	take_PrefetchAssets	Code3	176	1	game_ProcessStep	assetmgr_LoadAsset72c2 take_ParseStatement		
+1010:1c26	FUN_1010_1c26	Code3	102	0		audio_StopChannel vet_GetBusyFlags		
+1010:1c8c	take_JumpToTake	Code3	314	2	?PATHDLG@@ZCHIIGJ@Z vepfn_JumpTake	path_Resolve ref_SetSecond take_LoadTake take_SetLoaded timer_Update		
+1010:1dc8	FUN_1010_1dc8	Code3	227	1	FUN_1010_1eac			
+1010:1eac	FUN_1010_1eac	Code3	1269	1	FUN_1010_b928	FUN_1010_1dc8 FUN_1010_3152 FUN_1010_31a4 _fstrrchr _stat assetmgr_LoadAsset72c2 dlg_SetPathA path_Resolve ref_SwapSecond timer_Update vet_SetBusyFlags video_PlayAvi	MESSAGEBOX	"MISSING.BMP"
+1010:23a6	dat_GetByte5d	Code3	14	1	FUN_1010_a7ee			
+1010:23b4	app_RestartGame	Code3	195	3	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z app_LocateGameFiles	asset_UnlockData dat_Close engine_FrameUpdate take_ClearScene take_SetAnimRunning timer_Update wave_Stop		
+1010:2478	dat_GetByte5c	Code3	14	5	FUN_1010_a7ee dat_OpenGroup dat_ReadFile take_LoadTake video_PlayAvi			
+1010:2486	game_ProcessStep	Code3	443	1	FUN_1008_5bfc	ExecuteNextVepCmnd assetmgr_GetCurrentBuffer assetmgr_PurgeFlagged assetmgr_UpdateLoads ref_SetSecond ref_SwapSecond take_ClearCueList take_ExecuteStatement take_GetLoaded take_ParseStatement take_PrefetchAssets take_ProcessCueList take_SetLoaded timer_Ticks60 vet_GetBusyFlags	MESSAGEBOX	
+1010:2642	Object_DeletingDtor	Code3	49	0		operator_delete		
+1010:2674	FUN_1010_2674	Code3	49	0		operator_delete		
+1010:2d1a	take_Player_ctor	Code3	717	1	app_LoadSettings	cue_ctor list_ctor operator_new		"C:\working"
+1010:2fe8	TakePlayer_dtor	Code3	284	1	TakePlayer_DeletingDtor	list_RemoveAll operator_delete take_FreeBuffer5bc	GLOBALFREE GLOBALUNLOCK _LCLOSE	
+1010:3104	dlg_SetPathA	Code3	25	1	FUN_1010_1eac	config_SetPathA		
+1010:311e	dlg_SetPath218	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z	config_SetPath218		
+1010:3138	dlg_SetPathB	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z	config_SetPathB		
+1010:3152	FUN_1010_3152	Code3	29	2	FUN_1008_8e34 FUN_1010_1eac	FUN_1010_7e44		
+1010:3170	dlg_SetPathC	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z	config_SetPathC		
+1010:318a	dlg_SetPath110	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z	config_SetPath110		
+1010:31a4	FUN_1010_31a4	Code3	25	1	FUN_1010_1eac	FUN_1010_7fb0		
+1010:31be	dlg_SetPath194	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z	config_SetPath194		
+1010:31d8	dlg_SetPath29c	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z	config_SetPath29c		
+1010:31f2	dlg_SetPath320	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z ?PATHDLG@@ZCHIIGJ@Z	config_SetPath320		
+1010:320c	dlg_SetPathD	Code3	25	1	?GOBDLG@@ZCHIIGJ@Z	config_SetPathD		
+1010:3226	dlg_SetPath08c	Code3	25	2	?GOBDLG@@ZCHIIGJ@Z app_LocateGameFiles	config_SetPath08c		
+1010:3240	take_GetLoaded	Code3	15	2	FUN_1010_a7ee game_ProcessStep			
+1010:3250	take_SetLoaded	Code3	18	2	game_ProcessStep take_JumpToTake			
+1010:3262	take_UnloadTake	Code3	131	3	FUN_1010_a7ee dat_FindDisc dat_OpenGroup	dat_Close	GLOBALFREE GLOBALUNLOCK	
+1010:32e6	FUN_1010_32e6	Code3	847	1	FUN_1010_688e	_fstricmp assetmgr_Release dat_Close list_GetData list_Next list_RemoveHead path_Resolve take_SetMusicMode video_PlayAvi	GLOBALFREE GLOBALUNLOCK	
+1010:363a	assetmgr_Find	Code3	346	2	asset_Release audio_ReleaseChannel	_fstricmp dat_Close list_GetData list_Next list_RemoveHead list_RemoveNode path_Resolve take_ResetCounters	GLOBALFREE GLOBALUNLOCK	
+1010:3798	assetmgr_UpdateLoads	Code3	201	1	game_ProcessStep	list_GetData list_Next list_RemoveHead list_RemoveNode		
+1010:3866	assetmgr_EvictIfNeeded	Code3	241	3	assetmgr_LoadAsset72c2 assetmgr_LoadFile dat_ReadToGlobal	list_GetData list_Next list_RemoveHead list_RemoveNode		
+1010:395c	assetmgr_PurgeFlagged	Code3	337	1	game_ProcessStep	assetmgr_Release list_GetData list_Next list_RemoveHead		
+1010:3aae	take_ClearCueList	Code3	79	1	game_ProcessStep	list_DeleteHead list_RemoveHead		
+1010:3afe	take_LoadTake	Code3	2912	1	take_JumpToTake	_fstrrchr assetmgr_Release dat_Close dat_GetByte5c dat_GetCurrentDisc dat_LookupTake dat_OpenByName dat_OpenGroup dat_ReadFile list_DeleteHead list_RemoveHead path_Resolve sprintf take_OpenTakeFile take_SetFlag5b4 take_SetFlag5b5 take_SetMusicMode video_PlayAvi	GLOBALFREE GLOBALUNLOCK MESSAGEBOX	"IA.TKE" "ZZYCD1.DAT" "ZZYCD2.DAT"
+1010:4664	assetmgr_Query	Code3	259	1	ExecuteNextVepCmnd	_fstricmp list_GetData list_Next list_RemoveHead path_Resolve		
+1010:4768	assetmgr_Release	Code3	496	6	FUN_1010_32e6 assetmgr_LoadAsset72c2 assetmgr_PurgeFlagged audio_ReleaseChannel sfx_Register take_LoadTake	_fstricmp dat_Close list_GetData list_Next list_RemoveHead path_Resolve	GLOBALFREE GLOBALLOCK GLOBALUNLOCK	
+1010:495e	assetmgr_LoadAsset72c2	Code3	967	2	FUN_1010_1eac take_PrefetchAssets	_fstricmp assetmgr_EvictIfNeeded assetmgr_Release dat_Close list_Find list_GetData list_Next list_RemoveHead operator_new path_Resolve	GLOBALFREE GLOBALUNLOCK	
+1010:4d2a	take_ProcessCueList	Code3	608	1	game_ProcessStep	_fstricmp list_GetData list_GetHead list_Next list_Prev list_RemoveHead path_Resolve ref_SetFirst video_Prepare		
+1010:4f8c	audio_LoadTrack	Code3	601	2	ExecuteNextVepCmnd take_ExecuteStatement	_fstricmp dat_Close list_GetData list_Next list_RemoveHead list_RemoveNode path_Resolve	GLOBALFREE GLOBALLOCK GLOBALUNLOCK	
+1010:51e8	assetmgr_GetCurrentBuffer	Code3	60	1	game_ProcessStep			
+1010:5226	take_ResetCounters	Code3	522	2	assetmgr_Find assetmgr_LoadFile	_fstrrchr list_GetData list_Next list_RemoveHead sprintf take_OpenTakeFile		
+1010:5432	assetmgr_LoadFile	Code3	1005	3	FUN_1010_64f4 FUN_1010_688e FUN_1010_a7ee	_fstrrchr assetmgr_EvictIfNeeded dat_Close list_Find operator_new path_Resolve take_ResetCounters	GLOBALFREE GLOBALUNLOCK	
+1010:5824	asset_UnlockData	Code3	76	1	app_RestartGame		GLOBALFREE GLOBALUNLOCK	
+1010:5870	dat_ReadToGlobal	Code3	506	2	FUN_1010_64f4 dat_ReadFile	assetmgr_EvictIfNeeded dat_Close	GLOBALALLOC GLOBALFREE GLOBALLOCK GLOBALUNLOCK	
+1010:5a6a	sfx_Register	Code3	173	1	take_ExecuteStatement	_fstricmp assetmgr_Release		
+1010:5b18	sfx_Lookup	Code3	74	1	take_IsChannelReady			
+1010:5b62	audio_GetChannelLimit	Code3	61	1	take_ExecuteStatement	_fstricmp		
+1010:5ba0	audio_SetChannelFile	Code3	559	2	ExecuteNextVepCmnd take_ExecuteStatement	dat_Close	GLOBALFREE GLOBALUNLOCK	
+1010:5dd2	audio_ReleaseChannel	Code3	1029	3	FUN_1010_924a audio_StopChannel wave_Stop	_fstricmp assetmgr_Find assetmgr_Release dat_Close	GLOBALFREE GLOBALUNLOCK	
+1010:61e0	asset_Release	Code3	782	8	anim_LoadCelPack stage_LoadBackground stage_UploadBackground take_ClearScene take_ResetScene take_SetBackground take_SetBackgroundAsset take_SetSlotPack	_fstricmp assetmgr_Find dat_Close list_GetData list_Next list_RemoveHead	GLOBALFREE GLOBALUNLOCK	
+1010:64f4	FUN_1010_64f4	Code3	919	1	FUN_1010_688e	_lseek assetmgr_LoadFile config_SetPath29cB dat_Close dat_ReadToGlobal sprintf	GLOBALFREE GLOBALUNLOCK MESSAGEBOX OPENFILE _HREAD	"MHD1.DAT"
+1010:688e	FUN_1010_688e	Code3	913	1	FUN_1008_5bfc	FUN_1000_12d4 FUN_1010_32e6 FUN_1010_64f4 assetmgr_LoadFile dat_Close dat_ReadFile path_Resolve ref_SwapSecond sprintf timer_Ticks60	GLOBALFREE GLOBALUNLOCK _HREAD	
+1010:6c24	Asset72c2_DeletingDtor	Code3	57	0		operator_delete		
+1010:6c5e	FUN_1010_6c5e	Code3	270	0		_fstrnicmp _fstrrchr operator_delete	GLOBALFREE GLOBALUNLOCK	
+1010:6d6c	TakePlayer_DeletingDtor	Code3	44	0		TakePlayer_dtor operator_delete		
+1010:72ca	list_ctor	Code3	26	2	take_Player_ctor vet_VM_ctor			
+1010:72e4	list_RemoveAll	Code3	55	2	TakePlayer_dtor vet_Reset	list_RemoveNode		
+1010:731c	list_RemoveHead	Code3	17	24	FUN_1010_32e6 asset_Release assetmgr_EvictIfNeeded assetmgr_Find assetmgr_LoadAsset72c2 assetmgr_PurgeFlagged assetmgr_Query assetmgr_Release assetmgr_UpdateLoads audio_LoadTrack take_ClearCueList take_LoadTake take_ProcessCueList take_ResetCounters vep_Compile vep_ParseNodeHeader vet_BuildRuntime vet_FlushPending vet_InitGlobals vet_LoadOrCompile vet_NewGame vet_Reset vet_Start vet_VM_ctor			
+1010:732e	list_GetHead	Code3	18	1	take_ProcessCueList			
+1010:7340	list_Prev	Code3	58	2	take_ProcessCueList vet_BuildRuntime			
+1010:737a	list_Next	Code3	58	19	FUN_1010_32e6 asset_Release assetmgr_EvictIfNeeded assetmgr_Find assetmgr_LoadAsset72c2 assetmgr_PurgeFlagged assetmgr_Query assetmgr_Release assetmgr_UpdateLoads audio_LoadTrack take_ProcessCueList take_ResetCounters vep_Compile vep_ParseNodeHeader vet_BuildRuntime vet_FlushPending vet_InitGlobals vet_Reset vet_Start			
+1010:73b4	list_InsertBefore	Code3	212	1	vet_BuildRuntime	list_AddTail operator_new		
+1010:748a	list_InsertAfter	Code3	219	1	vet_BuildRuntime	list_AddTail operator_new		
+1010:7566	list_AddTail	Code3	260	4	list_Find list_InsertAfter list_InsertBefore vet_BuildRuntime	operator_new		
+1010:766c	list_Find	Code3	234	4	assetmgr_LoadAsset72c2 assetmgr_LoadFile vep_ParseNodeHeader vet_BuildRuntime	list_AddTail operator_new		
+1010:7758	list_GetData	Code3	30	21	FUN_1010_32e6 asset_Release assetmgr_EvictIfNeeded assetmgr_Find assetmgr_LoadAsset72c2 assetmgr_PurgeFlagged assetmgr_Query assetmgr_Release assetmgr_UpdateLoads audio_LoadTrack take_ProcessCueList take_ResetCounters vep_Compile vep_CompileFile vep_ParseNodeHeader vep_ReadSourceFile vet_BuildRuntime vet_FlushPending vet_InitGlobals vet_Reset vet_SetCurrentNode			
+1010:7778	list_DeleteHead	Code3	26	4	take_ClearCueList take_LoadTake vet_LoadOrCompile vet_Reset	list_RemoveNode		
+1010:7792	list_RemoveNode	Code3	223	9	assetmgr_EvictIfNeeded assetmgr_Find assetmgr_UpdateLoads audio_LoadTrack list_DeleteHead list_RemoveAll vet_FlushPending vet_InitGlobals vet_Reset	operator_delete		
+1010:7874	cue_ctor	Code3	206	1	take_Player_ctor			
+1010:7942	take_FreeBuffer5bc	Code3	74	1	TakePlayer_dtor		GLOBALFREE GLOBALUNLOCK	
+1010:798e	dat_LookupTake	Code3	758	1	take_LoadTake	_filelength _fmemmove _fstricmp _fstrrchr take_GetChannelFlag util_Nop	GLOBALALLOC GLOBALLOCK _HREAD _LCLOSE _LOPEN	"ZZY.DIR"
+1010:7c88	video_Prepare	Code3	441	1	take_ProcessCueList	_fstat dat_FindEntry video_PlayAvi	_LCLOSE _LOPEN	
+1010:7e44	FUN_1010_7e44	Code3	188	1	FUN_1010_3152	lib_crt_1000_1220		
+1010:7f02	config_SetPathC	Code3	57	1	dlg_SetPathC			
+1010:7f3c	config_SetPathB	Code3	57	1	dlg_SetPathB			
+1010:7f76	config_SetPathA	Code3	57	1	dlg_SetPathA			
+1010:7fb0	FUN_1010_7fb0	Code3	57	1	FUN_1010_31a4			
+1010:7fea	config_SetPath218	Code3	57	1	dlg_SetPath218			
+1010:8024	config_SetPath110	Code3	57	1	dlg_SetPath110			
+1010:805e	config_SetPath194	Code3	57	1	dlg_SetPath194			
+1010:8098	config_SetPath29c	Code3	57	1	dlg_SetPath29c			
+1010:80d2	config_SetPath320	Code3	57	1	dlg_SetPath320			
+1010:810c	take_SetFlag5b4	Code3	20	1	take_LoadTake			
+1010:8120	take_SetFlag5b5	Code3	20	1	take_LoadTake			
+1010:8134	config_SetPathD	Code3	56	1	dlg_SetPathD			
+1010:816c	config_SetPath29cB	Code3	57	1	FUN_1010_64f4			
+1010:81a6	config_SetPath08c	Code3	57	1	dlg_SetPath08c			
+1010:81e0	config_SetPath08cB	Code3	57	3	dat_FindDisc dat_OpenByName dat_OpenGroup			
+1010:821a	video_PlayAvi	Code3	955	5	FUN_1010_1eac FUN_1010_32e6 take_ExecuteStatement take_LoadTake video_Prepare	dat_GetByte5c lib_crt_1000_1220 path_Resolve	_LCLOSE _LOPEN	
+1010:85e0	path_Resolve	Code3	388	14	FUN_1010_1eac FUN_1010_32e6 FUN_1010_688e assetmgr_Find assetmgr_LoadAsset72c2 assetmgr_LoadFile assetmgr_Query assetmgr_Release audio_LoadTrack dat_ReadFile take_JumpToTake take_LoadTake take_ProcessCueList video_PlayAvi	_fstrnicmp _fstrrchr		
+1010:878a	ref_ctor	Code3	26	1	app_LoadSettings			
+1010:87a4	ref_Clear	Code3	22	1	app_Shutdown			
+1010:87ba	ref_SetSecond	Code3	27	2	game_ProcessStep take_JumpToTake			
+1010:87d6	ref_SetFirst	Code3	18	3	take_ExecuteStatement take_ProcessCueList take_SetMusicMode			
+1010:87e8	ref_SwapSecond	Code3	48	3	FUN_1010_1eac FUN_1010_688e game_ProcessStep			
+1010:8818	timer_Ticks60	Code3	42	2	FUN_1010_688e game_ProcessStep		TIMEGETTIME	
+1010:8842	wave_Init	Code3	506	1	app_LoadSettings	wave_Stop	GLOBALALLOC GLOBALFREE GLOBALLOCK GLOBALUNLOCK MESSAGEBOX WAVEOUTGETDEVCAPS	
+1010:8a3e	wave_GetState	Code3	15	1	take_ParseStatement			
+1010:8a4e	wave_Shutdown	Code3	122	1	app_Shutdown	wave_Stop	GLOBALFREE GLOBALUNLOCK	
+1010:8ac8	wave_Stop	Code3	262	7	FUN_1008_c2d6 FUN_1010_b928 app_RestartGame audio_StopChannel wave_Init wave_PlayStream wave_Shutdown	audio_ReleaseChannel	WAVEOUTCLOSE WAVEOUTRESET WAVEOUTUNPREPAREHEADER	
+1010:8bce	wave_Pause	Code3	255	4	FUN_1008_7bae FUN_1008_7f4a app_Shutdown game_Pause		WAVEOUTCLOSE WAVEOUTPAUSE WAVEOUTRESET WAVEOUTUNPREPAREHEADER	
+1010:8cce	wave_PlayBuffer	Code3	433	5	FUN_1008_6ca2 FUN_1008_7b42 FUN_1008_7bae FUN_1008_7ea6 timer_Resume		MESSAGEBOX WAVEOUTOPEN WAVEOUTPAUSE WAVEOUTPREPAREHEADER WAVEOUTRESET WAVEOUTRESTART WAVEOUTWRITE	
+1010:8e80	wave_PlayStream	Code3	794	3	ExecuteNextVepCmnd take_ExecuteStatement take_IsChannelReady	audio_StopChannel wave_Stop	WAVEOUTOPEN WAVEOUTPAUSE WAVEOUTPREPAREHEADER	
+1010:919e	audio_StopChannel	Code3	170	3	FUN_1010_1c26 take_ExecuteStatement wave_PlayStream	audio_ReleaseChannel wave_Stop		
+1010:924a	FUN_1010_924a	Code3	1049	1	FUN_1008_5bfc	FUN_1000_0010 FUN_1000_0308 audio_Convert16to8 audio_CopyU8 audio_MixS16 audio_MixU8 audio_ReleaseChannel	WAVEOUTRESTART WAVEOUTWRITE	
+1010:96b0	cd_CheckDrive	Code3	149	1	app_LoadSettings	operator_new	SETERRORMODE	
+1010:9746	dat_FreeBuffers	Code3	95	1	app_Shutdown	operator_delete	_LCLOSE	
+1010:97a6	dat_Close	Code3	69	16	FUN_1010_32e6 FUN_1010_64f4 FUN_1010_688e app_RestartGame asset_Release assetmgr_Find assetmgr_LoadAsset72c2 assetmgr_LoadFile assetmgr_Release audio_LoadTrack audio_ReleaseChannel audio_SetChannelFile dat_ReadToGlobal take_ExecuteStatement take_LoadTake take_UnloadTake		_LCLOSE	
+1010:97ec	dat_FindDisc	Code3	661	2	dat_OpenByName dat_OpenGroup	_dos_findfirst _fstricmp app_LoadString config_SetPath08cB take_UnloadTake		"ZZYCD?.DAT"
+1010:9a84	dat_OpenByName	Code3	365	6	?GOBDLG@@ZCHIIGJ@Z FUN_1010_a7ee app_LocateGameFiles dat_OpenGroup dat_ReadFile take_LoadTake	_fstrrchr config_SetPath08cB dat_FindDisc dat_Open	_LCLOSE	
+1010:9bf6	dat_GetCurrentDisc	Code3	15	1	take_LoadTake			
+1010:9c06	dat_OpenGroup	Code3	1360	1	take_LoadTake	_dos_findfirst _fstricmp _lseek app_LoadString config_SetPath08cB dat_FindDisc dat_GetByte5c dat_OpenByName lib_crt_1000_807a take_UnloadTake	_HREAD _LCLOSE _LOPEN	"ZZYCD1.DAT" "ZZYCD2.DAT" "ZZYCD?.DAT"
+1010:a15c	dat_ReadFile	Code3	1309	2	FUN_1010_688e take_LoadTake	_fstat _fstricmp _lseek dat_GetByte5c dat_OpenByName dat_ReadToGlobal lib_crt_1000_807a path_Resolve timer_Update	_HREAD _LCLOSE _LOPEN	"ZZYCD1.DAT" "ZZYCD2.DAT"
+1010:a680	dat_FindEntry	Code3	120	1	video_Prepare	_fstricmp		
+1010:a6f8	dat_Open	Code3	245	1	dat_OpenByName	app_LoadString	_LOPEN	
+1010:a7ee	FUN_1010_a7ee	Code3	690	1	FUN_1008_5bfc	_lseek assetmgr_LoadFile dat_GetByte5c dat_GetByte5d dat_OpenByName lib_crt_1000_807a take_GetLoaded take_UnloadTake	_HREAD	"ZZYCD1.DAT" "ZZYCD2.DAT"
+1010:aab4	callback_Thunk0c	Code3	18	2	vet_LoadState vet_Step			
+1010:aac6	callback_Thunk0e	Code3	21	9	vep_Compile vep_CompileNode vep_ParseNodeHeader vet_EnterNode vet_LoadGame vet_LoadOrCompile vet_LoadState vet_RunSetBlock vet_Step			
+1010:aadc	callback_Thunk0a	Code3	17	2	vet_EvalVariableRef vet_ExecStatement			
+1010:aaee	str_ctor	Code3	175	19	take_CompileVepExpr vep_ClassifyStatement vep_CompileNode vep_CompileStatement vep_ParseNodeHeader vepfn_MedalHelper vet_BuildRuntime vet_ExecStatement vet_FindVariable vet_InitGlobals vet_InitRuntimeNames vet_LoadGame vet_RandomString vet_ReadCompiled vet_RegisterBuiltin vet_SetNamedVariable vet_Start vet_Step vet_VM_ctor	operator_delete operator_new		
+1010:ab9e	vetnode_ctor	Code3	293	2	vep_Compile vet_ReadCompiled	operator_delete operator_new		
+1010:acc4	vetnode_ctor_size	Code3	310	1	take_CompileVepExpr	operator_delete operator_new		
+1010:adfc	vetnode_copy_ctor	Code3	290	1	vep_Compile	operator_delete operator_new		
+1010:af20	str_CharAt	Code3	55	8	vep_CompileFile vep_CompileStatement vep_NextToken vep_ReadIdentifier vep_ReadOperatorToken vep_ReadSourceFile vet_FormatDescription vet_InitRuntimeNames			
+1010:af58	str_GetData	Code3	18	10	FUN_1010_e8c6 vep_Compile vep_CompileNode vep_CompileStatement vet_EnterNode vet_LoadGame vet_LoadState vet_Step vetnode_GetName vetnode_GetString1			
+1010:af6a	str_Length	Code3	14	8	vep_CompileFile vep_CompileNode vep_CompileStatement vep_ReadSourceFile vet_BuildRuntime vet_LoadState vet_Start vet_Step			
+1010:af78	str_IsEmpty	Code3	19	5	vep_ClassifyStatement vep_CompileFile vep_ReadSourceFile vet_FormatDescription vet_Step			
+1010:af8c	str_Clear	Code3	16	4	vep_ClassifyStatement vep_ParseNodeHeader vet_FormatDescription vet_SetCurrentNode			
+1010:af9c	str_Equals	Code3	134	1	vet_LoadGame			
+1010:b022	str_EqualsNoCase	Code3	110	2	vep_ClassifyStatement vep_ParseNodeHeader			
+1010:b090	str_EqualsAlt	Code3	133	0				
+1010:b118	str_Compare	Code3	129	13	vep_Compile vep_CompileNode vep_CompileStatement vepfn_MedalHelper vet_BuildRuntime vet_FindNode vet_FindVariable vet_JumpToNode vet_LoadGame vet_LoadState vet_RandomString vet_RegisterBuiltin vet_SetNamedVariable			
+1010:b19a	str_Assign	Code3	249	6	vep_ClassifyStatement vet_BuildRuntime vet_EnterNode vet_JumpToNode vet_LoadState vet_SetCurrentNode	operator_delete operator_new		
+1010:b294	str_AppendCStr	Code3	258	17	take_CompileVepExpr vep_ClassifyStatement vep_NextToken vep_ParseNodeHeader vep_ReadIdentifier vepfn_MedalHelper vet_BuildRuntime vet_FindVariable vet_InitGlobals vet_InitRuntimeNames vet_LoadState vet_RandomString vet_RegisterBuiltin vet_SetNamedVariable vet_Step vet_VM_ctor vetnode_AppendName	operator_delete operator_new		
+1010:b398	str_Concat	Code3	248	2	vep_ClassifyStatement vet_Step	operator_delete operator_new		
+1010:b492	str_AssignCStr	Code3	259	6	vep_ClassifyStatement vep_CompileFile vep_ReadChar vep_ReadSourceFile vet_FormatDescription vet_Step	operator_delete operator_new		
+1010:b598	FUN_1010_b598	Code3	234	1	vet_FormatDescription	operator_delete operator_new		
+1010:b684	vetnode_dtor	Code3	61	3	FUN_1018_7a26 FUN_1018_7ade vet_Reset	operator_delete		
+1010:b6c2	str_AppendChar	Code3	91	3	vet_SaveGame vet_SaveVariables vet_WriteCompiled	ostream_write		
+1010:b71e	str_ReadFromStream	Code3	350	3	vet_LoadGame vet_LoadState vet_ReadCompiled	istream_get operator_delete operator_new		
+1010:b87e	FUN_1010_b87e	Code3	84	0		operator_delete		
+1010:b8ee	vepfn_JumpTake	Code3	57	0		take_JumpToTake vet_SetBusyFlags		
+1010:b928	FUN_1010_b928	Code3	110	0		FUN_1010_1eac take_Wait vet_SetBusyFlags wave_Stop		
+1010:b996	hotspot_RefreshAll	Code3	79	0				
+1010:b9e6	FUN_1010_b9e6	Code3	84	0				
+1010:ba3a	vepfn_BUSY	Code3	42	0		vet_GetBusyFlags		
+1010:ba64	vepfn_CONTROL	Code3	103	0				
+1010:bacc	vepfn_HOTSPOT	Code3	103	0				
+1010:bb34	vepfn_INIT_IZZY_GAME	Code3	1000	0		vepfn_MedalHelper vet_InitGlobals vet_StoreVariableThunk		
+1010:bf1c	vepfn_PLAYER_NAME_OK	Code3	43	0				
+1010:bf48	vepfn_HIDE_EASTER_EGGS	Code3	1120	0		rand vepfn_MedalHelper vet_StoreVariableThunk		
+1010:c3a8	vepfn_SET_CONTROL_PANEL	Code3	154	0				
+1010:c460	vepfn_SET_CONTROLS	Code3	92	0				
+1010:c4bc	vepfn_SET_DEFAULT_CONTROLS	Code3	92	0				
+1010:c518	vepfn_SET_HOTSPOTS	Code3	62	0				
+1010:c556	vepfn_SHOW_MESSAGE	Code3	34	0				
+1010:c578	vepfn_SETS_READY	Code3	115	0		vepfn_MedalHelper vet_RandomPickA		
+1010:c5ec	vepfn_FUSE_SETS	Code3	341	0		vepfn_MedalHelper vepfn_NextCompetitionHelper vet_RandomPickA vet_RandomPickB vet_StoreVariableThunk		
+1010:c742	vepfn_HAS_MEDALS	Code3	299	1	vepfn_CAN_COMPETE	vepfn_MedalHelper vet_RandomPickA		
+1010:c86e	vepfn_CAN_COMPETE	Code3	171	0		vepfn_HAS_MEDALS vepfn_MedalHelper vet_RandomPickA		
+1010:c91a	vepfn_MEDAL_TO_WIN	Code3	310	0		vepfn_MedalHelper vet_RandomPickA		
+1010:ca52	vepfn_MEDAL_TO_LOSE	Code3	309	0		vepfn_MedalHelper vet_RandomPickA		
+1010:cb88	vepfn_NEXT_MEDAL	Code3	225	0		rand		
+1010:cc6a	vepfn_NEXT_COMPETITION	Code3	280	0		rand vepfn_NextCompetitionHelper		
+1010:cd82	vepfn_PLAYED_INTRO	Code3	22	0				
+1010:cd98	vepfn_SAVE_GAME_OK	Code3	44	0				
+1010:cdc4	vepfn_RND	Code3	78	0		rand		
+1010:d1f8	code_ctor	Code3	45	4	take_CompileVepExpr vep_CompileNode vet_ReadCompiled vet_VM_ctor			
+1010:d226	code_dtor	Code3	60	1	vet_Reset	operator_delete		
+1010:d262	code_ctor_size	Code3	266	0		operator_delete operator_new		
+1010:d36e	code_AppendWord	Code3	194	2	vep_CompileNode vep_CompileStatement	operator_delete operator_new		
+1010:d432	code_AppendByte	Code3	192	2	vep_CompileNode vep_CompileStatement	operator_delete operator_new		
+1010:d4f4	code_Assign	Code3	253	1	vet_EnterNode	operator_delete operator_new		
+1010:d5f2	code_SetBytes	Code3	235	1	vet_SplitStatement	operator_delete operator_new		
+1010:d6de	code_Reset	Code3	20	3	take_CompileVepExpr vet_SetCurrentNode vet_SplitStatement			
+1010:d6f2	code_CurrentPtr	Code3	22	1	vet_SplitStatement			
+1010:d708	code_ReadByte	Code3	99	6	vet_EvalExpression vet_EvalVariableRef vet_ExecStatement vet_ReadOperator vet_SkipBalanced vet_SplitStatement			
+1010:d76c	code_ReadWordB	Code3	87	1	vet_EvalVariableRef			
+1010:d7c4	code_ReadWordC	Code3	87	3	vet_EvalVariableRef vet_ExecStatement vet_SplitStatement			
+1010:d81c	code_ReadWordA	Code3	87	1	vet_SplitStatement			
+1010:d874	code_Tell	Code3	14	8	take_CompileVepExpr vet_EvalExpression vet_EvalVariableRef vet_ExecStatement vet_RunSetBlock vet_SkipBalanced vet_SplitStatement vet_Step			
+1010:d882	code_Length	Code3	14	5	take_CompileVepExpr vet_EvalExpression vet_ExecStatement vet_RunSetBlock vet_Step			
+1010:d890	code_Skip	Code3	43	2	vet_SkipBalanced vet_SplitStatement			
+1010:d8bc	code_Seek	Code3	46	6	vet_EvalExpression vet_EvalVariableRef vet_ExecStatement vet_RunSetBlock vet_SkipBalanced vet_Step			
+1010:d8ec	code_SetLength	Code3	27	1	vet_EvalExpression			
+1010:d908	code_WriteToStream	Code3	82	2	vet_SaveGame vet_WriteCompiled	ostream_write		
+1010:d95a	code_ReadFromStream	Code3	257	2	vet_LoadState vet_ReadCompiled	istream_read operator_delete operator_new		
+1010:da5c	Code_DeletingDtor	Code3	83	0		operator_delete		
+1010:dab4	rect_Subtract	Code3	299	1	stage_ComputeDirtyRects			
+1010:dbe2	util_Nop	Code3	1	1	dat_LookupTake			
+1010:dbe4	vet_SetCurrentNode	Code3	348	4	vep_Compile vet_NewGame vet_Start vet_VM_ctor	code_Reset list_GetData str_Assign str_Clear		
+1010:dd42	vet_FlushPending	Code3	123	2	vet_NewGame vet_RunSetBlock	list_GetData list_Next list_RemoveHead list_RemoveNode		
+1010:ddbe	vet_BuildRuntime	Code3	1187	2	vet_InitRuntimeNames vet_Start	list_AddTail list_Find list_GetData list_InsertAfter list_InsertBefore list_Next list_Prev list_RemoveHead operator_new str_AppendCStr str_Assign str_Compare str_Length str_ctor		
+1010:e268	vep_ReadIdentifier	Code3	197	1	vep_CompileStatement	str_AppendCStr str_CharAt		
+1010:e32e	vep_ReadOperatorToken	Code3	280	1	vep_CompileStatement	str_CharAt		
+1010:e44a	vep_NextToken	Code3	371	1	vep_ClassifyStatement	str_AppendCStr str_CharAt		
+1010:e5c2	vep_ClassifyStatement	Code3	723	3	take_CompileVepExpr vep_CompileNode vet_Start	atexit str_AppendCStr str_Assign str_AssignCStr str_Clear str_Concat str_EqualsNoCase str_IsEmpty str_ctor vep_NextToken		
+1010:e89a	vetnode_GetName	Code3	21	3	FUN_1008_76f0 FUN_1008_c2d6 game_UpdateDebugTitle	str_GetData		
+1010:e8b0	vetnode_GetString1	Code3	21	1	game_UpdateDebugTitle	str_GetData		
+1010:e8c6	FUN_1010_e8c6	Code3	21	1	FUN_1008_c2d6	str_GetData		
+1010:e8dc	vetnode_AppendName	Code3	25	2	?JUMPDLG@@ZCHIIGJ@Z FUN_1008_76f0	str_AppendCStr		
+1010:e8f6	vep_TrimLine	Code3	221	1	vep_ReadSourceLine			
+1010:e9d6	vep_ParseHeader	Code3	622	1	vep_ReadSourceLine			"AUTHOR:" "START:"
+1010:ec4a	vep_ReadSourceLine	Code3	375	2	vep_CompileFile vep_ReadSourceFile	istream_getline vep_ParseHeader vep_TrimLine		
+1018:0000	vet_NeedsRecompile	Code4	824	1	vet_LoadOrCompile	_stat _unlink		
+1018:0338	vep_ParseNodeHeader	Code4	572	2	vep_CompileFile vep_ReadSourceFile	callback_Thunk0e list_Find list_GetData list_Next list_RemoveHead operator_new sprintf str_AppendCStr str_Clear str_EqualsNoCase str_ctor		
+1018:0574	vep_ReadSourceFile	Code4	641	1	vet_LoadOrCompile	ifstream_vbase_dtor ios_dtor lib_ios_1000_20ee list_GetData str_AssignCStr str_CharAt str_IsEmpty str_Length vep_ParseNodeHeader vep_ReadChar vep_ReadSourceLine		
+1018:07fc	vep_CompileFile	Code4	1572	1	vet_LoadOrCompile	ifstream_vbase_dtor ios_dtor lib_ios_1000_20ee list_GetData str_AssignCStr str_CharAt str_IsEmpty str_Length vep_ParseNodeHeader vep_ReadChar vep_ReadSourceLine		
+1018:0e2e	vep_ReadChar	Code4	268	2	vep_CompileFile vep_ReadSourceFile	istream_get str_AssignCStr		
+1018:0f3c	ini_ReadValueA	Code4	75	1	app_ParseSettingsStream			
+1018:0f88	ini_ReadValueB	Code4	75	1	app_ParseSettingsStream			
+1018:0fd4	ini_ReadValueC	Code4	75	1	app_ParseSettingsStream			
+1018:1020	ini_ReadValueD	Code4	75	1	app_ParseSettingsStream			
+1018:106c	ini_ReadValueE	Code4	75	1	app_ParseSettingsStream			
+1018:10b8	vet_RegisterBuiltin	Code4	331	1	RegisterVepBuiltins	atexit str_AppendCStr str_Compare str_ctor		
+1018:1204	vet_VM_ctor	Code4	864	1	app_LoadSettings	code_ctor list_RemoveHead list_ctor srand str_AppendCStr str_ctor vet_EnterNode vet_InitGlobals vet_SetCurrentNode	TIMEGETTIME	
+1018:1564	vet_Reset	Code4	511	1	VetVM_DeletingDtor	__vec_ctor code_dtor list_DeleteHead list_GetData list_Next list_RemoveAll list_RemoveHead list_RemoveNode vet_FreeNodes vetnode_dtor		
+1018:1764	vet_Start	Code4	639	1	vet_LoadOrCompile	atexit list_Next list_RemoveHead srand str_Length str_ctor vep_ClassifyStatement vet_BuildRuntime vet_EnterNode vet_InitGlobals vet_InitRuntimeNames vet_SetCurrentNode	TIMEGETTIME	
+1018:19e4	vet_InitRuntimeNames	Code4	236	1	vet_Start	atexit str_AppendCStr str_CharAt str_ctor vet_BuildRuntime		
+1018:1ad2	vep_Compile	Code4	1978	1	vet_LoadOrCompile	callback_Thunk0e list_GetData list_Next list_RemoveHead operator_new sprintf str_Compare str_GetData vep_CompileNode vep_FreeCompilerState vet_FreeNodes vet_SetCurrentNode vetnode_copy_ctor vetnode_ctor		
+1018:2292	vet_FreeNodes	Code4	450	3	vep_Compile vet_LoadOrCompile vet_Reset	operator_delete		
+1018:2454	vep_FreeCompilerState	Code4	459	1	vep_Compile	operator_delete		
+1018:2620	vep_CompileNode	Code4	679	1	vep_Compile	atexit callback_Thunk0e code_AppendByte code_AppendWord code_ctor operator_new sprintf str_Compare str_GetData str_Length str_ctor vep_ClassifyStatement vep_CompileStatement		
+1018:28c8	vep_CompileStatement	Code4	604	2	take_CompileVepExpr vep_CompileNode	atexit code_AppendByte code_AppendWord lib_crt_1000_3848 str_CharAt str_Compare str_GetData str_Length str_ctor vep_ReadIdentifier vep_ReadOperatorToken		
+1018:2b26	vet_FindNode	Code4	179	1	vet_InitGlobals	str_Compare		
+1018:2bdc	vet_WriteCompiled	Code4	636	1	vet_LoadOrCompile	code_WriteToStream ostream_write str_AppendChar		
+1018:2e58	vet_ReadCompiled	Code4	1438	1	vet_LoadOrCompile	code_ReadFromStream code_ctor istream_read operator_delete operator_new str_ReadFromStream str_ctor vetnode_ctor		
+1018:33fa	FUN_1018_33fa	Code4	109	0		rand vet_GetVariable		
+1018:3468	vet_SkipBalanced	Code4	168	3	vet_EvalExpression vet_EvalVariableRef vet_ExecStatement	code_ReadByte code_Seek code_Skip code_Tell		
+1018:3524	vet_EvalVariableRef	Code4	904	1	vet_EvalExpression	callback_Thunk0a code_ReadByte code_ReadWordB code_ReadWordC code_Seek code_Tell rand vet_EvalExpression vet_GetVariable vet_SkipBalanced		
+1018:38b0	vet_EnsureArray	Code4	281	1	vet_StoreVariable	operator_delete operator_new		
+1018:39ca	vet_GetVariable	Code4	192	6	FUN_1018_33fa vet_EvalVariableRef vet_ExecStatement vet_RandomPickA vet_RandomPickB vet_RandomString			
+1018:3a8a	vet_StoreVariable	Code4	347	6	vepfn_NextCompetitionHelper vet_ExecStatement vet_FindVariable vet_InitGlobals vet_SetNamedVariable vet_StoreVariableThunk	vet_EnsureArray		
+1018:3be6	vepfn_MedalHelper	Code4	231	9	FUN_1008_8bb0 vepfn_CAN_COMPETE vepfn_FUSE_SETS vepfn_HAS_MEDALS vepfn_HIDE_EASTER_EGGS vepfn_INIT_IZZY_GAME vepfn_MEDAL_TO_LOSE vepfn_MEDAL_TO_WIN vepfn_SETS_READY	atexit str_AppendCStr str_Compare str_ctor		
+1018:3cd0	vet_ReadOperator	Code4	396	2	vet_EvalExpression vet_ExecStatement	code_ReadByte		
+1018:3e62	vet_EvalExpression	Code4	645	6	take_CompileVepExpr vet_EvalExpression vet_EvalVariableRef vet_ExecStatement vet_RunSetBlock vet_Step	code_Length code_ReadByte code_Seek code_SetLength code_Tell vet_EvalExpression vet_EvalVariableRef vet_ReadOperator vet_SkipBalanced		
+1018:40ec	vet_ExecStatement	Code4	958	2	vet_RunSetBlock vet_Step	atexit callback_Thunk0a code_Length code_ReadByte code_ReadWordC code_Seek code_Tell str_ctor vet_EvalExpression vet_GetVariable vet_ReadOperator vet_SkipBalanced vet_StoreVariable		
+1018:44b2	vet_SplitStatement	Code4	381	2	vet_RunSetBlock vet_Step	code_CurrentPtr code_ReadByte code_ReadWordA code_ReadWordC code_Reset code_SetBytes code_Skip code_Tell		
+1018:4644	vet_EnterNode	Code4	477	7	vet_JumpToNode vet_LoadState vet_NewGame vet_Restart vet_Start vet_Step vet_VM_ctor	callback_Thunk0e code_Assign sprintf str_Assign str_GetData		
+1018:4822	vet_RunSetBlock	Code4	409	1	vet_Step	callback_Thunk0e code_Length code_Seek code_Tell vet_EvalExpression vet_ExecStatement vet_FlushPending vet_SetNamedVariable vet_SplitStatement		
+1018:49c0	vet_FormatDescription	Code4	951	1	vet_Step	FUN_1010_b598 str_AssignCStr str_CharAt str_Clear str_IsEmpty		
+1018:4d7a	vet_Step	Code4	2993	1	FUN_1008_5bfc	_fstricmp atexit callback_Thunk0c callback_Thunk0e code_Length code_Seek code_Tell lib_crt_1000_7ff0 str_AppendCStr str_AssignCStr str_Concat str_GetData str_IsEmpty str_Length str_ctor vet_EnterNode vet_EvalExpression vet_ExecStatement vet_FormatDescription vet_RandomString vet_RunSetBlock vet_SetNamedVariable vet_SplitStatement		
+1018:593c	vet_InitGlobals	Code4	520	3	vepfn_INIT_IZZY_GAME vet_Start vet_VM_ctor	atexit list_GetData list_Next list_RemoveHead list_RemoveNode str_AppendCStr str_ctor vet_FindNode vet_StoreVariable		
+1018:5b44	vet_StoreVariableThunk	Code4	32	3	vepfn_FUSE_SETS vepfn_HIDE_EASTER_EGGS vepfn_INIT_IZZY_GAME	vet_StoreVariable		
+1018:5b64	vepfn_NextCompetitionHelper	Code4	44	4	FUN_1008_7408 FUN_1008_9614 vepfn_FUSE_SETS vepfn_NEXT_COMPETITION	vet_StoreVariable		
+1018:5b90	vet_SetNamedVariable	Code4	222	3	vet_NewGame vet_RunSetBlock vet_Step	atexit str_AppendCStr str_Compare str_ctor vet_StoreVariable		
+1018:5c70	vet_FindVariable	Code4	221	1	?VARDLG@@ZCHIIGJ@Z	atexit str_AppendCStr str_Compare str_ctor vet_StoreVariable		
+1018:5d4e	vet_RandomPickA	Code4	99	8	FUN_1008_8604 game_RefreshHud vepfn_CAN_COMPETE vepfn_FUSE_SETS vepfn_HAS_MEDALS vepfn_MEDAL_TO_LOSE vepfn_MEDAL_TO_WIN vepfn_SETS_READY	rand vet_GetVariable		
+1018:5db2	vet_RandomPickB	Code4	98	4	FUN_1008_7fe2 FUN_1008_8604 game_RefreshHud vepfn_FUSE_SETS	rand vet_GetVariable		
+1018:5e14	vet_RandomString	Code4	281	1	vet_Step	atexit rand str_AppendCStr str_Compare str_ctor vet_GetVariable		
+1018:5f2e	vet_NewGame	Code4	291	1	game_ReloadVep	list_RemoveHead srand vet_EnterNode vet_FlushPending vet_SetCurrentNode vet_SetNamedVariable	TIMEGETTIME	
+1018:6052	vet_SetBusyFlags	Code4	48	9	ExecuteNextVepCmnd FUN_1008_6ca2 FUN_1008_7b42 FUN_1008_7bae FUN_1008_7ea6 FUN_1010_1eac FUN_1010_b928 take_ExecuteStatement vepfn_JumpTake			
+1018:6082	vet_GetBusyFlags	Code4	15	3	FUN_1010_1c26 game_ProcessStep vepfn_BUSY			
+1018:6092	vet_Restart	Code4	52	1	?MAINWNDPROC@@ZCJIIIJ@Z	vet_EnterNode		
+1018:60c6	vet_JumpToNode	Code4	204	2	?JUMPDLG@@ZCHIIGJ@Z FUN_1008_76f0	str_Assign str_Compare vet_EnterNode		
+1018:6196	vet_LoadOrCompile	Code4	1735	1	game_ReloadVep	callback_Thunk0e ifstream_vbase_dtor ios_dtor lib_ios_1000_2060 lib_ios_1000_23fe lib_ios_1000_2558 list_DeleteHead list_RemoveHead ofstream_vbase_dtor sprintf vep_Compile vep_CompileFile vep_ReadSourceFile vet_FreeNodes vet_NeedsRecompile vet_ReadCompiled vet_Start vet_WriteCompiled	MESSAGEBOX _LCLOSE _LOPEN	
+1018:6866	take_CompileVepExpr	Code4	344	1	take_ParseVepExpr	atexit code_Length code_Reset code_Tell code_ctor str_AppendCStr str_ctor vep_ClassifyStatement vep_CompileStatement vet_EvalExpression vetnode_ctor_size		
+1018:69be	vet_SaveGame	Code4	706	1	?MAINWNDPROC@@ZCJIIIJ@Z	code_WriteToStream ostream_write str_AppendChar vet_SaveVariables		"zzy_Adv_24:"
+1018:6c80	vet_SaveVariables	Code4	450	1	vet_SaveGame	ostream_write str_AppendChar		
+1018:6e44	vet_LoadState	Code4	1610	1	?MAINWNDPROC@@ZCJIIIJ@Z	_fstricmp callback_Thunk0c callback_Thunk0e code_ReadFromStream istream_read operator_delete str_AppendCStr str_Assign str_Compare str_GetData str_Length str_ReadFromStream vet_EnterNode vet_LoadGame	MESSAGEBOX	"zzy_Adv_24:"
+1018:7492	vet_LoadGame	Code4	1061	1	vet_LoadState	atexit callback_Thunk0e istream_read operator_delete operator_new sprintf str_Compare str_Equals str_GetData str_ReadFromStream str_ctor		
+1018:7a26	FUN_1018_7a26	Code4	183	0		operator_delete vetnode_dtor		
+1018:7ade	FUN_1018_7ade	Code4	78	0		operator_delete vetnode_dtor		
+1018:7b2c	VetVM_DeletingDtor	Code4	44	0		operator_delete vet_Reset		
+1018:82aa	anim_LoadCelPack	Code4	1728	1	anim_TickSlot	_fstrncmp asset_Release sprintf	GLOBALLOCK GLOBALUNLOCK MESSAGEBOX	
+1018:896e	anim_LoadPendingPack	Code4	294	1	anim_TickSlot			
+1018:8a96	stage_UploadBackground	Code4	418	1	anim_TickAllSlots	asset_Release	GLOBALLOCK GLOBALUNLOCK SETRECT	
+1018:8c3a	stage_LoadBackground	Code4	1330	1	anim_TickSlot	asset_Release stage_DecodeBackground	GLOBALLOCK GLOBALUNLOCK SETRECTEMPTY	
+1018:9172	anim_SetCel	Code4	811	1	anim_Step		SETRECTEMPTY	
+1018:94a0	anim_UpdateBounds	Code4	364	1	anim_TickSlot			
+1018:960c	stage_UpdatePaletteFade	Code4	635	1	anim_TickAllSlots	crt_fp_thunk_a		
+1018:988a	anim_SavePrevBounds	Code4	352	1	anim_TickSlot			
+1018:99ec	anim_TickSlot	Code4	1233	2	FUN_1008_54fc anim_TickAllSlots	anim_ApplyScale anim_LoadCelPack anim_LoadPendingPack anim_SavePrevBounds anim_UpdateBounds stage_InvalidateSlot stage_LoadBackground		
+1018:9ec2	anim_TickAllSlots	Code4	120	1	engine_FrameUpdate	anim_TickSlot stage_InvalidateSlot stage_UpdatePaletteFade stage_UploadBackground		
+1018:9f3a	stage_PaletteChanged	Code4	696	2	stage_Init stage_UpdateEffects			
+1018:a1f6	stage_BuildRemapTables	Code4	179	1	stage_Init		GETPALETTEENTRIES	
+1018:a2aa	stage_UpdateWaitOrFade	Code4	118	1	engine_FrameUpdate	stage_UpdateFade stage_UpdateWait		
+1018:a322	stage_UpdateWait	Code4	567	1	stage_UpdateWaitOrFade	stage_ResetPaletteWork		
+1018:a55c	stage_UpdateFade	Code4	461	1	stage_UpdateWaitOrFade	stage_ApplyFadeToPalette		
+1018:a72c	stage_ResetPaletteWork	Code4	174	2	stage_Init stage_UpdateWait			
+1018:a7da	stage_ApplyFadeToPalette	Code4	175	2	stage_Init stage_UpdateFade			
+1018:a88a	stage_ColorDistance	Code4	159	0				
+1018:a92a	stage_UpdateEffects	Code4	510	1	engine_FrameUpdate	stage_PaletteChanged stage_SetPaletteRangeNow stage_SetPaletteRangeTarget		
+1018:ab2a	stage_DecodeBackground	Code4	1072	1	stage_LoadBackground			
+1018:b06a	stage_CopyPalette	Code4	112	1	stage_Init		HMEMCPY	
+1018:b0da	stage_CopyRectToScreen	Code4	410	1	engine_FrameUpdate		HMEMCPY	
+1018:b276	blit_RawOpaque	Code4	1490	1	stage_BlitCel			
+1018:b850	blit_RawTransparent	Code4	1037	1	stage_BlitCel			
+1018:bc60	blit_Copy	Code4	777	1	stage_BlitCel		HMEMCPY	
+1018:bf6a	stage_BlitCel	Code4	994	3	stage_DrawSlot stage_DrawSlotClipped stage_DrawSprite	blit_Copy blit_RawOpaque blit_RawTransparent		
+1018:c350	stage_InvalidateSlot	Code4	1103	3	anim_Step anim_TickAllSlots anim_TickSlot	stage_SetSlotDrawOrder	SETRECT SETRECTEMPTY	
+1018:c7a6	stage_SetSlotDrawOrder	Code4	325	1	stage_InvalidateSlot			
+1018:c8ec	sprite_DrawRawVariant	Code4	1715	2	sprite_DrawDispatchB sprite_DrawMMP1Variant			
+1018:cfa8	sprite_DrawMMP1	Code4	1154	2	sprite_DrawDispatch sprite_DrawMMP1Variant			
+1018:d430	sprite_DrawMMP1Variant	Code4	949	1	sprite_DrawDispatchC	sprite_DrawMMP1 sprite_DrawRawVariant		
+1018:d7ea	sprite_DrawDispatchB	Code4	1480	1	sprite_DrawDispatchC	sprite_DrawRawVariant		
+1018:ddba	sprite_DrawDispatch	Code4	1049	1	sprite_DrawDispatchC	sprite_DrawMMP1		
+1018:e1d8	sprite_DrawDispatchC	Code4	886	2	stage_DrawSlot stage_DrawSprite	sprite_DrawDispatch sprite_DrawDispatchB sprite_DrawMMP1Variant		
+1018:e554	FUN_1018_e554	Code4	135	1	FUN_1008_7408			
+1018:e5dc	stage_DrawSlotClipped	Code4	534	1	stage_DrawSlot	stage_BlitCel	COPYRECT INTERSECTRECT SETRECT	
+1018:e7f6	stage_DrawSlot	Code4	315	1	engine_FrameUpdate	sprite_DrawDispatchC stage_BlitCel stage_DrawSlotClipped	INTERSECTRECT	
+1018:e934	stage_PresentToWindow	Code4	559	2	FUN_1008_54fc engine_FrameUpdate		COMBINERGN COPYRECT OFFSETRECT OFFSETRGN Ordinal_106 Ordinal_111 Ordinal_112 SELECTCLIPRGN SETPALETTEENTRIES SETRECTRGN	
+1018:eb64	anim_ApplyScale	Code4	750	2	anim_Step anim_TickSlot	_ftol crt_fp_thunk_a		
+1020:0000	anim_UpdateMotion	Code5	835	1	anim_Step	_ftol crt_fp_thunk_b		
+1020:0346	anim_UpdatePath	Code5	590	1	anim_Step	_ftol		
+1020:0596	anim_NextFrame	Code5	259	1	anim_Step			
+1020:069c	anim_Step	Code5	1840	1	stage_ComputeDirtyRects	anim_ApplyScale anim_NextFrame anim_SetCel anim_UpdateMotion anim_UpdatePath stage_InvalidateSlot		
+1020:0dd6	stage_ComputeDirtyRects	Code5	1584	1	engine_FrameUpdate	anim_Step rect_Subtract	COPYRECT INTERSECTRECT SETRECTEMPTY UNIONRECT	
+1020:1408	stage_BuildClipRegion	Code5	535	1	engine_FrameUpdate		COMBINERGN COPYRECT INTERSECTRECT SETRECTEMPTY SETRECTRGN	
+1020:1620	stage_SortDrawOrder	Code5	404	2	FUN_1008_54fc engine_FrameUpdate			
+1020:17b4	stage_CollectOverlaps	Code5	444	2	FUN_1008_54fc engine_FrameUpdate		INTERSECTRECT	
+1020:1972	stage_DrawSprite	Code5	112	2	FUN_1008_54fc engine_FrameUpdate	sprite_DrawDispatchC stage_BlitCel		

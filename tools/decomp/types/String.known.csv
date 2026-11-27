@@ -1,0 +1,5 @@
+offset,type,count,name,comment
+0x0000,ptr32,1,vtable,
+0x0004,ptr32,1,data,far char buffer
+0x0008,int16,1,capacity,
+0x000a,int16,1,length,

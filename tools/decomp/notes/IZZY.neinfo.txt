@@ -1,0 +1,38 @@
+﻿File        : C:\Users\User\Desktop\izzy\decomp\bin\IZZY.EXE (779264 bytes)
+Linker      : 5.60   TargetOS: 2 (2=Windows)   ExpectedWinVer: 3.10
+Flags       : 0x0302  AutoDataSeg: 7  AlignShift: 9
+Entry CS:IP : 1:052C   SS:SP : 7:0000
+
+Segments (7):
+    1 CODE fileOff=0x000A00 len=0xA4D0 min=0xA4D0 flags=0x3D50 reloc
+    2 CODE fileOff=0x00B600 len=0xEF7C min=0xEF7C flags=0x1D50 reloc
+    3 CODE fileOff=0x01AA00 len=0xEDC8 min=0xEDC8 flags=0x1D50 reloc
+    4 CODE fileOff=0x029A00 len=0xEE53 min=0xEE53 flags=0x1D50 reloc
+    5 CODE fileOff=0x039000 len=0x1AA4 min=0x1AA4 flags=0x1D50 reloc
+    6 DATA fileOff=0x000000 len=0x0000 min=0x0156 flags=0x0C51 
+    7 DATA fileOff=0x03B000 len=0x2958 min=0x2958 flags=0x0D51 reloc
+
+Imported modules (8):
+  KERNEL
+  GDI
+  USER
+  WIN87EM
+  MSVIDEO
+  COMMDLG
+  MMSYSTEM
+  TOOLHELP
+
+Resident names:
+  IZZY @0
+  ?STARTUP@@ZCHIIGJ@Z @1
+  ?TEXTPROC@@ZCJIIIJ@Z @2
+  ?MENUPROC@@ZCJIIIJ@Z @3
+  ___EXPORTEDSTUB @4
+  _SHI_INVOKEERRORHANDLER1 @5
+  ?PATHDLG@@ZCHIIGJ@Z @6
+  ?VARDLG@@ZCHIIGJ@Z @7
+  ?MAINWNDPROC@@ZCJIIIJ@Z @8
+  ?GOBDLG@@ZCHIIGJ@Z @9
+  ?JUMPDLG@@ZCHIIGJ@Z @10
+  ?EXITDLG@@ZCHIIGJ@Z @11
+  ?ABOUT@@ZCHIIGJ@Z @12

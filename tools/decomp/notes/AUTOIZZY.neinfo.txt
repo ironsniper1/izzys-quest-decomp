@@ -1,0 +1,28 @@
+﻿File        : C:\Users\User\Desktop\izzy\decomp\bin\AUTOIZZY.EXE (1431996 bytes)
+Linker      : 5.60   TargetOS: 2 (2=Windows)   ExpectedWinVer: 3.10
+Flags       : 0x0302  AutoDataSeg: 8  AlignShift: 4
+Entry CS:IP : 6:6B4E   SS:SP : 8:0000
+
+Segments (8):
+    1 CODE fileOff=0x000260 len=0x8C0B min=0x8C0B flags=0x1D50 reloc
+    2 CODE fileOff=0x008F80 len=0xADF1 min=0xADF1 flags=0x1D50 reloc
+    3 CODE fileOff=0x014040 len=0xDC94 min=0xDC94 flags=0x1D50 reloc
+    4 CODE fileOff=0x021EE0 len=0xD653 min=0xD653 flags=0x1D50 reloc
+    5 CODE fileOff=0x02FDA0 len=0xC57D min=0xC57D flags=0x1D50 reloc
+    6 CODE fileOff=0x03C600 len=0xB6A2 min=0xB6A2 flags=0x1D50 reloc
+    7 DATA fileOff=0x000000 len=0x0000 min=0x00D8 flags=0x0C51 
+    8 DATA fileOff=0x047FE0 len=0x1CF4 min=0x1CF4 flags=0x0D51 reloc
+
+Imported modules (7):
+  KERNEL
+  GDI
+  USER
+  KEYBOARD
+  COMMDLG
+  SHELL
+  TOOLHELP
+
+Resident names:
+  HELPER @0
+  ___EXPORTEDSTUB @1
+  _AFX_VERSION @2

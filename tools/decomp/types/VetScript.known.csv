@@ -1,0 +1,10 @@
+﻿offset,type,count,name,comment
+0x0000,ptr:String,1,desc,asset hints (e.g. "DDBR0001.WAV\r\nMDBR0001.BMP")
+0x0004,ptr:Code,1,code1,setup code
+0x0008,ptr:Code,1,code2,body code
+0x000c,ptr:String,1,s1,
+0x0010,ptr:String,1,s2,e.g. "MIDI"
+0x0014,int16,1,flags,bit 2 / bit 4 read by vet_EnterNode
+0x0016,int16,1,v16,not read at runtime
+0x0018,int16,1,v18,not read at runtime
+0x001a,int16,1,v1a,not read at runtime

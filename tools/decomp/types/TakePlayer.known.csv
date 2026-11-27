@@ -1,0 +1,29 @@
+﻿offset,type,count,name,comment
+0x0000,ptr32,1,vtable,1010:72be
+0x0004,ptr:Game,1,owner,engine (same object as +0x14c)
+0x0008,ptr32,1,game,
+0x002e,ptr32,1,readPtr,huge pointer into TAKE bytecode (wraps +0x6c selector)
+0x0036,int16,1,moreStatements,
+0x003c,uint8,1,opcode,current TAKE opcode
+0x003e,int16,1,arg1,
+0x0040,int32,1,arg2,
+0x0046,uint8,8,argString,string argument (filename)
+0x014c,ptr:Game,1,engine,engine object: +4 Stage; +0x14 hotspot list; +0x1c audio; +0x20 VetVM
+0x0150,ptr32,1,assets,
+0x0154,ptr32,1,ref154,
+0x0158,ptr32,1,builtinCtx,VEP builtin context
+0x0180,int16,1,channelMask,
+0x0182,int16,1,musicPending,
+0x0184,uint8,1,channelFlag,
+0x0186,int16,1,mode186,
+0x025c,uint8,1,loaded,
+0x036c,int32,1,counter36c,
+0x0370,int32,1,counter370,
+0x0374,int32,1,counter374,
+0x0380,ptr32,2,cueList,
+0x0388,ptr32,1,curBuffer,freed by TakePlayer_dtor
+0x038c,int16,1,curBufferLen,
+0x0396,ptr32,3,cacheType0,assets by path type 0
+0x03a2,ptr32,3,cacheType2,assets by path type 2
+0x03ae,ptr32,3,cacheType1,assets by path type 1
+0x03ba,ptr32,1,pathResolver,

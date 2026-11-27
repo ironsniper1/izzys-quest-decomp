@@ -1,0 +1,5 @@
+﻿offset,type,count,name,comment
+0x0000,ptr32,1,vtable,
+0x0426,int16,1,deviceId,set by wave_Init (inferred)
+0x1094,int16,1,playing,checked by wave_Pause
+0x1098,int16,1,state,wave_GetState

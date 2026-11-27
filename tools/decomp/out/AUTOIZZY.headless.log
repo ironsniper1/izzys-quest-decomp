@@ -1,0 +1,151 @@
+2026-11-22 22:18:23 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/User/Desktop/izzy/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-22 22:18:23 INFO  (LoggingInitialization) Using log file: C:\Users\User\Desktop\izzy\decomp\out\AUTOIZZY.headless.log  
+2026-11-22 22:18:23 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-22 22:18:23 INFO  (Preferences) Loading user preferences: C:\Users\User\Desktop\izzy\tools\ghidra_home\settings\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-22 22:18:23 INFO  (ClassSearcher) Searching for classes...  
+2026-11-22 22:18:27 INFO  (ClassSearcher) Class search complete (3054 ms)  
+2026-11-22 22:18:27 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-22 22:18:27 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-22 22:18:27 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-22 22:18:28 INFO  (DefaultTrustManagerFactory) Loaded 51 trusted CA certificates from the OS trust store.  
+2026-11-22 22:18:29 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-11-22 22:18:30 INFO  (AnalyzeHeadless) Headless startup complete (9267 ms)  
+2026-11-22 22:18:30 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-11-22 22:18:31 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\User\Desktop\izzy\decomp\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-22 22:18:31 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-22 22:18:31 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-22 22:18:32 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-22 22:18:32 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-22 22:18:32 INFO  (HeadlessAnalyzer)      project: C:\Users\User\Desktop\izzy\decomp\ghidra_project\Izzy  
+2026-11-22 22:18:32 INFO  (HeadlessAnalyzer) IMPORTING: file:///C:/Users/User/Desktop/izzy/decomp/bin/AUTOIZZY.EXE  
+2026-11-22 22:18:39 DEBUG (PortableExecutable) Expected InvalidNTHeaderException, ignoring  
+2026-11-22 22:18:39 DEBUG (PortableExecutable) Expected InvalidNTHeaderException, ignoring  
+2026-11-22 22:18:40 DEBUG (SleighLanguage) Took 1371ms (732ms inside lock) to initialize language C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-11-22 22:18:40 INFO  (ProgramLoader) Using Loader: New Executable (NE)  
+2026-11-22 22:18:40 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:16:Protected Mode:default  
+2026-11-22 22:18:40 INFO  (ProgramLoader) Using Library Search Path: [., C:\Windows\SysWOW64, C:\Users\User\Desktop\izzy\tools\jdk-25\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Program Files (x86)\Common Files\Oracle\Java\java8path, C:\Program Files (x86)\Common Files\Oracle\Java\javapath, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files\dotnet\, C:\Program Files (x86)\ZeroTier\One\, C:\Users\User\AppData\Local\Microsoft\WindowsApps]  
+2026-11-22 22:18:44 INFO  (ProgramLoader) Additional info:
+Loading file:///C:/Users/User/Desktop/izzy/decomp/bin/AUTOIZZY.EXE?MD5=a4c6813ddc674098828ff69231093c0b...
+------------------------------------------------
+
+Searching 12 paths for library COMMDLG...
+Library not found.
+------------------------------------------------
+
+Searching 12 paths for library GDI...
+Library not found.
+------------------------------------------------
+
+Searching 12 paths for library KERNEL...
+Library not found.
+------------------------------------------------
+
+Searching 12 paths for library KEYBOARD...
+Library not found.
+------------------------------------------------
+
+Searching 12 paths for library SHELL...
+Library not found.
+------------------------------------------------
+
+Searching 12 paths for library TOOLHELP...
+Library not found.
+------------------------------------------------
+
+Searching 12 paths for library USER...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/user.exe
+------------------------------------------------
+
+Applying C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\symbols\win16\kernel.exports
+Applying C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\symbols\win16\gdi.exports
+Applying C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\symbols\win16\user.exports
+Applying C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\symbols\win16\commdlg.exports
+Applying C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\symbols\win16\toolhelp.exports
+Linking the External Programs of 'AUTOIZZY.EXE' to imported libraries...
+  [KERNEL] -> not found in project
+  [GDI] -> not found in project
+  [USER] -> not found in project
+  [KEYBOARD] -> not found in project
+  [COMMDLG] -> not found in project
+  [SHELL] -> not found in project
+  [TOOLHELP] -> not found in project
+------------------------------------------------
+
+  
+2026-11-22 22:18:44 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-22 22:18:44 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///C:/Users/User/Desktop/izzy/decomp/bin/AUTOIZZY.EXE  
+2026-11-22 22:18:48 WARN  (DecompileCallback) Decompiling 1028:7650, pcode error at 1028:dfe8: Could not follow disassembly flow into non-existing memory at 1028:dfe8  
+2026-11-22 22:18:48 WARN  (DecompileCallback) Decompiling 1028:7650, pcode error at 1028:d88e: Could not follow disassembly flow into non-existing memory at 1028:d88e  
+2026-11-22 22:18:48 WARN  (DecompileCallback) Decompiling 1028:7650, pcode error at 1028:d88c: Could not follow disassembly flow into non-existing memory at 1028:d88c  
+2026-11-22 22:19:11 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-22 22:19:11 INFO  (PackedDatabaseCache) Packed database cache: C:\Users\User\Desktop\izzy\tools\ghidra_home\cache\ghidra\packed-db-cache  
+2026-11-22 22:19:11 DEBUG (PackedDatabaseCache) Using cached packed database: C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\typeinfo\generic\generic_clib.gdt  
+2026-11-22 22:19:12 DEBUG (SleighLanguage) Took 910ms (297ms inside lock) to initialize language C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> C:\Users\User\Desktop\izzy\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-11-22 22:19:13 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-22 22:19:21 INFO  (FormatStringAnalyzer) No functions detected that make variadic function calls with format strings containing format specifiers  
+2026-11-22 22:19:21 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.769 secs
+    Apply Data Archives                        1.489 secs
+    Call Convention ID                         0.010 secs
+    Call-Fixup Installer                       0.109 secs
+    Create Function                            2.453 secs
+    Data Reference                             0.001 secs
+    Decompiler Switch Analysis                 4.764 secs
+    Demangler GNU                              0.174 secs
+    Disassemble                                6.887 secs
+    Disassemble Entry Points                   1.120 secs
+    Embedded Media                             0.067 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.216 secs
+    Function Start Search                      0.207 secs
+    Non-Returning Functions - Discovered       1.167 secs
+    Reference                                  0.252 secs
+    Scalar Operand References                  2.233 secs
+    Segmented X86 Calling Conventions          0.474 secs
+    Shared Return Calls                        0.996 secs
+    Source Language Support                    0.003 secs
+    Stack                                      6.273 secs
+    Subroutine References                      0.566 secs
+    Subroutine References - One Time           0.000 secs
+    Variadic Function Signature Override       0.295 secs
+    X86 Function Callee Purge                  0.452 secs
+    x86 Constant Reference Analyzer            5.371 secs
+-----------------------------------------------------
+     Total Time   36 secs
+-----------------------------------------------------
+  
+2026-11-22 22:19:21 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///C:/Users/User/Desktop/izzy/decomp/bin/AUTOIZZY.EXE  
+2026-11-22 22:19:21 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportDecomp.java 'C:\Users\User\Desktop\izzy\decomp\out\AUTOIZZY'   
+2026-11-22 22:19:21 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\izzy\decomp\ghidra_scripts\ExportDecomp.java  
+2026-11-22 22:19:36 WARN  (DecompileCallback) Decompiling 1028:7650, pcode error at 1028:dfe8: Could not follow disassembly flow into non-existing memory at 1028:dfe8  
+2026-11-22 22:19:36 WARN  (DecompileCallback) Decompiling 1028:7650, pcode error at 1028:d88e: Could not follow disassembly flow into non-existing memory at 1028:d88e  
+2026-11-22 22:19:36 WARN  (DecompileCallback) Decompiling 1028:7650, pcode error at 1028:d88c: Could not follow disassembly flow into non-existing memory at 1028:d88c  
+2026-11-22 22:19:38 INFO  (GhidraScript) ExportDecomp.java> ExportDecomp: 1431 functions decompiled, 0 failed -> C:\Users\User\Desktop\izzy\decomp\out\AUTOIZZY  
+2026-11-22 22:19:38 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///C:/Users/User/Desktop/izzy/decomp/bin/AUTOIZZY.EXE  
+2026-11-22 22:19:38 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///C:/Users/User/Desktop/izzy/decomp/bin/AUTOIZZY.EXE  
+2026-11-22 22:19:38 INFO  (LocalFileSystem) /AUTOIZZY.EXE: file created (User)  
+2026-11-22 22:19:38 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /AUTOIZZY.EXE (Izzy:/AUTOIZZY.EXE)  
+2026-11-22 22:19:38 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

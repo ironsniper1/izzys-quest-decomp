@@ -1,0 +1,5 @@
+﻿offset,type,count,name,comment
+0x00a2,int16,1,curChannel,
+0x0132,int16,1,channelLimit,default 10
+0x0136,uint8,224,sfxNames,16 x 14-byte sound-effect file names (sfx_Register / sfx_Lookup)
+0x0216,uint8,14,lookupName,

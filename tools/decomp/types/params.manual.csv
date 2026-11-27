@@ -1,0 +1,7 @@
+﻿address,paramIndex,typeName,paramName
+1010:4768,0,TakePlayer,this
+1010:5a6a,0,AudioMgr,this
+1010:b6c2,0,String,this
+1010:dbe4,0,VetVM,this
+1018:5b90,0,VetVM,this
+1018:5e14,0,VetVM,this

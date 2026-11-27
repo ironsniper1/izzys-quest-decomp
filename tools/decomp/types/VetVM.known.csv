@@ -1,0 +1,30 @@
+﻿offset,type,count,name,comment
+0x0000,ptr32,1,vtable,1018:82a6
+0x0004,ptr32,1,current,current node (vet_Resume)
+0x0008,ptr32,2,listA,list (cleared on load)
+0x0010,ptr32,2,pending,pending list (vet_FlushPending)
+0x0018,int16,6,curName,String: current node name (copied by vet_EnterNode)
+0x0024,int16,6,curDesc,String: current node description
+0x0048,int16,6,curS1,String
+0x006c,int16,6,curS2,String
+0x0078,int16,1,nodeFlag2,v14 & 2
+0x007a,int16,1,nodeFlag4,v14 & 4
+0x00be,int16,1,exprMode,vet_ReadOperator mode switch
+0x01c4,int16,1,version,VET header version (5)
+0x01da,uint16,1,busyFlags,bit1 description pending; bit4 music loading; bit8 sound loading; BUSY() tests & 3
+0x01dc,int16,1,pc,body position to resume at (set by RETURN)
+0x01ea,int16,1,state1ea,
+0x01ec,int16,1,setDone,SET block already run for this entry
+0x02d6,int16,1,running,
+0x02d8,int16,1,entered,
+0x02de,ptr32,1,nodes,far array of VetNode* far array of node pointers
+0x02e2,int16,1,nodeCount,1315 in IZZY.VET
+0x02e4,int16,1,startNode,1205 = @START
+0x02e6,int16,1,currentNode,
+0x0308,int16,7,code1,Code: node setup code
+0x0316,int16,7,code2,Code: node body code
+0x01ee,int16,1,gosubDepth,
+0x02b0,int16,16,gosubPos,GOSUB return positions
+0x02d0,int16,1,looping,stopped on a LOOP statement
+0x02dc,int16,1,returning,entered by RETURN: SET is not rerun
+0x02e8,int16,16,gosubNode,GOSUB return nodes

@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Created-By: 25.0.5.1 (Eclipse Adoptium)
+Tool: Bnd-7.0.0.202310060912
+Bnd-LastModified: 1795450112919
+Import-Package: generic.jar,ghidra.app.cmd.disassemble,ghidra.app.cmd.fu
+ nction,ghidra.app.decompiler,ghidra.app.script,ghidra.program.model.add
+ ress,ghidra.program.model.data,ghidra.program.model.lang,ghidra.program
+ .model.listing,ghidra.program.model.mem,ghidra.program.model.pcode,ghid
+ ra.program.model.symbol,ghidra.util.task,java.io,java.lang,java.lang.in
+ voke,java.math,java.util,ghidra.app.plugin.core.osgi
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version>=25))"
+Bundle-SymbolicName: 2559020c
+Bundle-Version: 1.0
+Bundle-Name: 2559020c
+Bundle-Activator: GeneratedActivator
+

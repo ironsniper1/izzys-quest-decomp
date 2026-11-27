@@ -1,0 +1,546 @@
+2026-11-22 22:13:08 INFO  ExportDecomp.java> ExportDecomp: 646 functions decompiled, 13 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:19:38 INFO  ExportDecomp.java> ExportDecomp: 1431 functions decompiled, 0 failed -> C:\Users\User\Desktop\izzy\decomp\out\AUTOIZZY  
+2026-11-22 22:39:26 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 36, missing 0  
+2026-11-22 22:40:02 INFO  ExportDecomp.java> ExportDecomp: 646 functions decompiled, 13 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:44:27 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 42, missing 0  
+2026-11-22 22:45:11 INFO  ExportDecomp.java> ExportDecomp: 646 functions decompiled, 13 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:51:04 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 42, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 22:51:35 INFO  ExportDecomp.java> ExportDecomp: 646 functions decompiled, 13 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:51:36 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 22:53:41 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 87, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 22:54:12 INFO  ExportDecomp.java> ExportDecomp: 646 functions decompiled, 13 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:54:14 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 22:54:17 INFO  ExportAsm.java> ExportAsm: 63043 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:55:33 INFO  FixSeg16.java> FixSeg16: Code1 re-disassembled from 276 entries, recreated 276/276 functions  
+2026-11-22 22:55:40 INFO  FixSeg16.java> FixSeg16: analysis updated  
+2026-11-22 22:55:57 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 87, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 22:56:27 INFO  ExportDecomp.java> ExportDecomp: 682 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:56:28 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 22:56:31 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 22:59:59 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:00:30 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:00:31 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:00:33 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:02:55 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:02:55 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xfcc2 fields 152  
+2026-11-22 23:02:55 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 0 parameter types, failed 34  
+2026-11-22 23:03:27 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:03:28 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:03:31 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:04:08 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:04:08 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 150  
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 ERROR ApplyIzzyTypes.java> cannot type   
+2026-11-22 23:04:08 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 0 parameter types, failed 34  
+2026-11-22 23:04:39 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:04:40 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:04:43 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:05:09 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:05:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 150  
+2026-11-22 23:05:12 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 34 parameter types, failed 0  
+2026-11-22 23:05:42 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:05:44 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:05:47 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:06:18 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:06:18 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 150  
+2026-11-22 23:06:21 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 19 parameter types, failed 0  
+2026-11-22 23:06:52 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:06:53 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:06:55 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:07:18 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:07:19 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 150  
+2026-11-22 23:07:19 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 34 parameter types, failed 0  
+2026-11-22 23:07:50 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:07:51 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:07:54 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:08:51 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:08:51 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 150 (64K window, base at +0x8000)  
+2026-11-22 23:08:51 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 34 parameter types, failed 0  
+2026-11-22 23:09:23 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:09:24 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:09:27 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:10:08 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:10:08 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 127  
+2026-11-22 23:10:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 34 parameter types, failed 0  
+2026-11-22 23:10:40 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:10:41 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:10:44 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:11:25 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:11:25 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 127  
+2026-11-22 23:11:25 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 42 parameter types, failed 0  
+2026-11-22 23:11:56 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:11:58 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:12:01 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:12:32 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 369, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:12:33 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 127  
+2026-11-22 23:12:33 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:13:04 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:13:05 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:13:08 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:14:17 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 428, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:14:17 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 127  
+2026-11-22 23:14:17 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:14:49 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:14:49 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:14:52 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:15:45 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 467, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:15:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 127  
+2026-11-22 23:15:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:16:16 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:16:17 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:16:20 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:16:56 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 488, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:16:57 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 127  
+2026-11-22 23:16:57 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:17:28 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:17:29 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:17:32 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:25:23 INFO  ExportVtables.java> ExportVtables: done  
+2026-11-22 23:27:16 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 585, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:27:16 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 48  
+2026-11-22 23:27:16 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:27:47 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:27:48 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:27:51 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:28:24 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 585, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:28:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-22 23:28:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:28:55 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:28:56 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:28:59 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:30:01 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 664, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:30:01 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-22 23:30:01 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:30:32 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:30:33 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:30:36 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:31:11 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:31:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-22 23:31:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 40 parameter types, failed 0  
+2026-11-22 23:31:46 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:31:47 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:31:50 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:33:14 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:33:14 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-22 23:33:14 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-22 23:33:14 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-22 23:33:14 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x3be fields 28  
+2026-11-22 23:33:14 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 24  
+2026-11-22 23:33:17 ERROR ApplyIzzyTypes.java> 1018:6196: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2}  
+2026-11-22 23:33:17 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 73 parameter types, failed 1  
+2026-11-22 23:33:48 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:33:49 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:33:51 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:35:45 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:35:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-22 23:35:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-22 23:35:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-22 23:35:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x3be fields 28  
+2026-11-22 23:35:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 24  
+2026-11-22 23:35:46 ERROR ApplyIzzyTypes.java> 1018:6196: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2}  
+2026-11-22 23:35:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 82 parameter types, failed 1  
+2026-11-22 23:36:17 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:36:18 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:36:21 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:36:50 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:36:50 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-22 23:36:50 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-22 23:36:50 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-22 23:36:50 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x3be fields 28  
+2026-11-22 23:36:50 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 24  
+2026-11-22 23:36:50 ERROR ApplyIzzyTypes.java> 1018:6196: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2}  
+2026-11-22 23:36:50 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 82 parameter types, failed 1  
+2026-11-22 23:37:22 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:37:23 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:37:26 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:37:53 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-22 23:37:53 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-22 23:37:53 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-22 23:37:53 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-22 23:37:53 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x3be fields 28  
+2026-11-22 23:37:53 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 24  
+2026-11-22 23:37:53 ERROR ApplyIzzyTypes.java> 1018:6196: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2}  
+2026-11-22 23:37:53 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 82 parameter types, failed 1  
+2026-11-22 23:38:25 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-22 23:38:26 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-22 23:38:28 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:12:29 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:12:29 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:12:31 ERROR ApplyIzzyTypes.java> 1018:6196: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2}  
+2026-11-23 00:12:31 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 115 parameter types, failed 1  
+2026-11-23 00:13:01 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:13:02 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:13:05 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:13:35 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:13:35 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:13:36 ERROR ApplyIzzyTypes.java> 1018:6196: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2} / retry: Cannot invoke "ghidra.program.model.listing.Parameter.setDataType(ghidra.program.model.data.DataType, ghidra.program.model.symbol.SourceType)" because "p2" is null  
+2026-11-23 00:13:36 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 115 parameter types, failed 1  
+2026-11-23 00:14:07 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:14:08 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:14:10 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:14:49 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:15:21 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:15:22 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:15:25 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:15:54 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:15:54 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:15:55 ERROR ApplyIzzyTypes.java> cannot type 1018:6196  
+2026-11-23 00:15:55 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 115 parameter types, failed 1  
+2026-11-23 00:16:26 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:16:27 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:16:30 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:16:57 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:16:57 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:16:57 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:16:57 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:16:58 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:16:58 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:16:58 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:16:58 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:16:58 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:16:58 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:16:58 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:16:59 ERROR ApplyIzzyTypes.java> cannot type 1018:6196  
+2026-11-23 00:16:59 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 115 parameter types, failed 1  
+2026-11-23 00:16:59 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:17:29 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:17:30 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:17:33 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:18:24 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 116 parameter types, failed 0  
+2026-11-23 00:18:24 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:18:56 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:18:57 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:19:00 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:19:43 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:20:15 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:20:16 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:20:19 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:21:11 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:21:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:21:15 ERROR ApplyIzzyTypes.java> 1010:4768: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2} / retry: Cannot invoke "ghidra.program.model.listing.Parameter.setDataType(ghidra.program.model.data.DataType, ghidra.program.model.symbol.SourceType)" because "p2" is null  
+2026-11-23 00:21:16 ERROR ApplyIzzyTypes.java> 1010:5a6a: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2} / retry: Cannot invoke "ghidra.program.model.listing.Parameter.setDataType(ghidra.program.model.data.DataType, ghidra.program.model.symbol.SourceType)" because "p2" is null  
+2026-11-23 00:21:16 ERROR ApplyIzzyTypes.java> 1010:b6c2: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2} / retry: Cannot invoke "ghidra.program.model.listing.Parameter.setDataType(ghidra.program.model.data.DataType, ghidra.program.model.symbol.SourceType)" because "p2" is null  
+2026-11-23 00:21:17 ERROR ApplyIzzyTypes.java> 1010:dbe4: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2} / retry: Cannot invoke "ghidra.program.model.listing.Parameter.setDataType(ghidra.program.model.data.DataType, ghidra.program.model.symbol.SourceType)" because "p2" is null  
+2026-11-23 00:21:17 ERROR ApplyIzzyTypes.java> 1018:5b90: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2} / retry: Cannot invoke "ghidra.program.model.listing.Parameter.setDataType(ghidra.program.model.data.DataType, ghidra.program.model.symbol.SourceType)" because "p2" is null  
+2026-11-23 00:21:17 ERROR ApplyIzzyTypes.java> 1018:5e14: Variable storage conflict between param_1{Stack[0x4]:4} and param_2{Stack[0x6]:2} / retry: Cannot invoke "ghidra.program.model.listing.Parameter.setDataType(ghidra.program.model.data.DataType, ghidra.program.model.symbol.SourceType)" because "p2" is null  
+2026-11-23 00:21:17 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 227 parameter types, failed 6  
+2026-11-23 00:21:17 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:21:48 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:21:49 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:21:52 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:22:37 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:22:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1018:5b44  
+2026-11-23 00:22:38 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1018:5d4e  
+2026-11-23 00:22:38 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 216 parameter types, failed 0  
+2026-11-23 00:22:38 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:23:08 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:23:10 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:23:12 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:23:45 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:23:45 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1010:4768  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1010:5a6a  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1010:b6c2  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1010:dbe4  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1018:5b90  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: merged split far pointer in 1018:5e14  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 222 parameter types, failed 0  
+2026-11-23 00:23:46 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:24:17 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:24:18 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:24:21 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:24:49 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 125  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 228 parameter types, failed 0  
+2026-11-23 00:24:49 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:25:21 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:25:22 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:25:25 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:26:10 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 130  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:26:10 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:26:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 228 parameter types, failed 0  
+2026-11-23 00:26:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:26:42 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:26:43 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:26:46 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:27:11 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 132  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 7  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 228 parameter types, failed 0  
+2026-11-23 00:27:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:27:43 INFO  ExportDecomp.java> ExportDecomp: 687 functions decompiled, 2 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:27:44 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:27:47 INFO  ExportAsm.java> ExportAsm: 66360 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:55:54 INFO  FindBytes.java> FindBytes 22481810 at 1018:500b in (no function) block Code4  
+2026-11-23 00:55:54 INFO  FindBytes.java> FindBytes b2441810 at 1018:4873 in vet_RunCode block Code4  
+2026-11-23 00:55:54 INFO  FindBytes.java> FindBytes b2441810 at 1018:5168 in (no function) block Code4  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0010  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0308  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0724  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0754  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0766  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:0b58  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:1068  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:12d4  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2a51  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2a60  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2a71  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:2cec  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:4700  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:48a6  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:6364  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:6ed2  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:8204  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:8288  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:83be  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:9d80  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1000:a258  
+2026-11-23 00:57:07 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:54fc  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:5bfc  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6ca2  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6e14  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6efa  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:6f7e  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:718e  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7290  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7334  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7408  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:75a2  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:76f0  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:77e4  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7978  
+2026-11-23 00:57:08 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7b42  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7bae  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7ea6  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7f4a  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:7f9e  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:8604  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:8bb0  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:8e34  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:95ac  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:9614  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:970c  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:9780  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:97b8  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:97ea  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:984c  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:b940  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:b978  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bb2c  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bb9a  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bbde  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bc0a  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bcbc  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bd7e  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:bfec  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:c186  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:c2d6  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1008:c3fc  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:1c26  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:1dc8  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:1eac  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:2674  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:6c5e  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:b87e  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:b928  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1010:b9e6  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1018:33fa  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1018:7a26  
+2026-11-23 00:57:09 INFO  FindHiddenFunctions.java> FindHiddenFunctions: new function at 1018:7ade  
+2026-11-23 00:57:15 INFO  FindHiddenFunctions.java> FindHiddenFunctions: pass 0 created 73  
+2026-11-23 00:57:15 INFO  FindHiddenFunctions.java> FindHiddenFunctions: pass 1 created 0  
+2026-11-23 00:57:15 INFO  FindHiddenFunctions.java> FindHiddenFunctions: total 73 new functions  
+2026-11-23 00:57:36 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 679, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 00:57:36 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 00:57:36 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 132  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 11  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 228 parameter types, failed 0  
+2026-11-23 00:57:37 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 00:58:11 INFO  ExportDecomp.java> ExportDecomp: 778 functions decompiled, 3 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 00:58:12 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 00:58:15 INFO  ExportAsm.java> ExportAsm: 75659 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 01:02:04 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 681, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 132  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 11  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 28  
+2026-11-23 01:02:04 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 01:02:05 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 229 parameter types, failed 0  
+2026-11-23 01:02:05 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 01:02:39 INFO  ExportDecomp.java> ExportDecomp: 778 functions decompiled, 3 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 01:02:40 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 01:02:43 INFO  ExportAsm.java> ExportAsm: 75659 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 01:03:09 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 681, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 132  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 11  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 32  
+2026-11-23 01:03:09 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 01:03:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 233 parameter types, failed 0  
+2026-11-23 01:03:11 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 01:03:45 INFO  ExportDecomp.java> ExportDecomp: 778 functions decompiled, 3 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 01:03:46 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 01:03:49 INFO  ExportAsm.java> ExportAsm: 75659 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 10:08:34 INFO  FixFunctionBodies.java> FixFunctionBodies: vepfn_HOTSPOT 1 -> 103 bytes  
+2026-11-23 10:08:34 INFO  FixFunctionBodies.java> FixFunctionBodies: vepfn_INIT_IZZY_GAME 1 -> 1000 bytes  
+2026-11-23 10:08:34 INFO  FixFunctionBodies.java> FixFunctionBodies: vepfn_HIDE_EASTER_EGGS 1 -> 1120 bytes  
+2026-11-23 10:08:34 INFO  FixFunctionBodies.java> FixFunctionBodies: vepfn_SET_CONTROLS 1 -> 92 bytes  
+2026-11-23 10:08:34 INFO  FixFunctionBodies.java> FixFunctionBodies: vepfn_FUSE_SETS 1 -> 341 bytes  
+2026-11-23 10:08:35 INFO  FixFunctionBodies.java> FixFunctionBodies: fixed 5 of 7 tiny functions  
+2026-11-23 10:09:00 INFO  ApplyIzzyNames.java> ApplyIzzyNames: renamed 681, missing 0 from C:\Users\User\Desktop\izzy\decomp\names.csv  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct AudioMgr size 0x25e fields 8  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Code size 0xe fields 5  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Game size 0x452 fields 24  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct Stage size 0xac18 fields 132  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct String size 0xc fields 4  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct TakePlayer size 0x5be fields 72  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetNode size 0x24 fields 11  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetScript size 0x1c fields 9  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct VetVM size 0x324 fields 32  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: struct WavePlayer size 0x109a fields 13  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 233 parameter types, failed 0  
+2026-11-23 10:09:00 INFO  ApplyIzzyTypes.java> ApplyIzzyTypes: applied 1 signatures, failed 0  
+2026-11-23 10:09:37 INFO  ExportDecomp.java> ExportDecomp: 778 functions decompiled, 3 failed -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  
+2026-11-23 10:09:38 INFO  ExportIndex.java> ExportIndex: wrote C:\Users\User\Desktop\izzy\decomp\out\IZZY\index.tsv  
+2026-11-23 10:09:41 INFO  ExportAsm.java> ExportAsm: 75659 instructions -> C:\Users\User\Desktop\izzy\decomp\out\IZZY  

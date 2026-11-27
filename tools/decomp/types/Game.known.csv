@@ -1,0 +1,8 @@
+﻿offset,type,count,name,comment
+0x0000,ptr32,1,vtable,1008:5fca
+0x0004,ptr:Stage,1,stage,
+0x0008,ptr:TakePlayer,1,take,
+0x0014,ptr32,1,hotspots,hotspot list (virtuals +0x18 add / +0x1c remove / +0x20 / +0x24)
+0x001c,ptr:WavePlayer,1,audio,wave/MIDI player (wave_Pause etc.)
+0x0020,ptr:VetVM,1,vm,
+0x0048,int16,1,paused,set by game_Pause
